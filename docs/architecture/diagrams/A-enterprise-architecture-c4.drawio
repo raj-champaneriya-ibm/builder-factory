@@ -80,50 +80,50 @@
         <mxCell id="A1-e25" value="adds gates, skills&lt;br&gt;and hooks" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A1-v16" target="A1-v14">
           <mxGeometry relative="1" x="-0.45" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v26" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="A1-v26" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="1370" y="130" width="300" height="190" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v27" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1380" y="138" width="280" height="16" as="geometry"/>
+        <mxCell id="A1-v27" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A1-v26">
+          <mxGeometry x="10" y="8" width="280" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v28" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;rounded=1;arcSize=40;" vertex="1" parent="1">
-          <mxGeometry x="1382" y="164.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A1-v28" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;rounded=1;arcSize=40;" vertex="1" parent="A1-v26">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v29" value="Person" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="165" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v29" value="Person" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="35" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1382" y="190.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A1-v30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A1-v26">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v31" value="Software system in scope" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="191" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v31" value="Software system in scope" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="61" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v32" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
-          <mxGeometry x="1382" y="216.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A1-v32" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="A1-v26">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v33" value="External system" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="217" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v33" value="External system" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="87" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v34" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1382" y="242.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A1-v34" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A1-v26">
+          <mxGeometry x="12" y="112.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v35" value="Trust boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="243" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v35" value="Trust boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="113" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-f36" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="A1-f36" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="A1-v26">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1382" y="277.0" as="sourcePoint"/>
-            <mxPoint x="1428" y="277.0" as="targetPoint"/>
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A1-v37" value="Relationship" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="269" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v37" value="Relationship" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="139" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v38" value="TB4" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1384" y="295.0" width="46" height="16" as="geometry"/>
+        <mxCell id="A1-v38" value="TB4" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A1-v26">
+          <mxGeometry x="14" y="165.0" width="46" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A1-v39" value="Trust note" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="295" width="220" height="24" as="geometry"/>
+        <mxCell id="A1-v39" value="Trust note" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A1-v26">
+          <mxGeometry x="70" y="165" width="220" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="A1-v40" value="&lt;b&gt;Key facts&lt;/b&gt;&lt;br&gt;&lt;br&gt;&amp;bull; The plugin is configuration plus one Node.js script; the host executes everything.&lt;br&gt;&lt;br&gt;&amp;bull; All agent state lives in repository files: plans, escalations, decision and progress logs.&lt;br&gt;&lt;br&gt;&amp;bull; Each agent falls back across models from different vendors, so repository content can reach any allowed vendor (TB2).&lt;br&gt;&lt;br&gt;&amp;bull; Plugin code fetched from GitHub runs on every tool call (TB3); repository hooks and instructions are trusted (TB4)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="1370" y="330" width="300" height="240" as="geometry"/>
@@ -169,8 +169,8 @@
         <mxCell id="A2-v9" value="&lt;b&gt;Model router&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;first available model in each agent's fallback list&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeColor=#616161;fontColor=#212121;" vertex="1" parent="A2-v4">
           <mxGeometry x="20" y="530" width="290" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v10" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v4">
-          <mxGeometry x="274" y="522" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v10" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v9">
+          <mxGeometry x="254" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v11" value="Builder Factory plugin &amp;middot; this repository &amp;middot; owner: Builder Factory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="430" y="130" width="580" height="700" as="geometry"/>
@@ -178,14 +178,14 @@
         <mxCell id="A2-v12" value="&lt;b&gt;Agent definitions&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Markdown prompts with YAML frontmatter · com.github.copilot/agents/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;architect · scout · builder · reviewer; tool lists, three-vendor model fallback, reasoning effort&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="30" y="50" width="520" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v13" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="514" y="42" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v13" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v12">
+          <mxGeometry x="484" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v14" value="&lt;b&gt;Plan rule&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Copilot instruction · rules/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;applies to docs/plans/**; discovered by VS Code only&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="30" y="175" width="250" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v15" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="244" y="167" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v15" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v14">
+          <mxGeometry x="214" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v16" value="&lt;b&gt;Templates&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Markdown · skills/factory-init/templates/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plan template (Factory-Contract v1), project map, rule copy&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="300" y="175" width="250" height="100" as="geometry"/>
@@ -193,11 +193,11 @@
         <mxCell id="A2-v17" value="&lt;b&gt;Platform skills&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Prompt skills · skills/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;factory-init · factory-configure with profiles.json (five profiles) · factory-doctor&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="30" y="300" width="520" height="90" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v18" value="F07" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="480" y="292" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v18" value="F07" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v17">
+          <mxGeometry x="450" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v19" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="514" y="292" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v19" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v17">
+          <mxGeometry x="484" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v20" value="&lt;b&gt;Hook config&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[JSON · hooks/hooks.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;preToolUse runs node guard-scope.mjs&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="30" y="420" width="210" height="100" as="geometry"/>
@@ -205,23 +205,23 @@
         <mxCell id="A2-v21" value="&lt;b&gt;Scope guard&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Node.js script · scripts/guard-scope.mjs]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;role-based edit denial; runs repository hooks; allows anything it does not recognise&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="300" y="415" width="250" height="120" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v22" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="412" y="407" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v22" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v21">
+          <mxGeometry x="112" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v23" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="446" y="407" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v23" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v21">
+          <mxGeometry x="146" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v24" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="480" y="407" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v24" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v21">
+          <mxGeometry x="180" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v25" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="514" y="407" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v25" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v21">
+          <mxGeometry x="214" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v26" value="&lt;b&gt;Manifests&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[JSON · plugin.json, marketplace.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;name, version 1.0.0, catalog source ./&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
           <mxGeometry x="30" y="560" width="250" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v27" value="F12" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v11">
-          <mxGeometry x="244" y="552" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v27" value="F12" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v26">
+          <mxGeometry x="214" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v28" value="Zero runtime dependencies; Node built-in modules only.&lt;br&gt;39 tests run locally in about one second; no CI." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="A2-v11">
           <mxGeometry x="305" y="570" width="245" height="90" as="geometry"/>
@@ -235,35 +235,35 @@
         <mxCell id="A2-v31" value="&lt;b&gt;Plan rule copy&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/instructions/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;needed by Copilot CLI; synchronised by hand&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="320" y="50" width="270" height="90" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v32" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="554" y="42" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v32" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v31">
+          <mxGeometry x="234" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v33" value="&lt;b&gt;Plans&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[docs/plans/*.plan.md]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;shared state: tasks, escalations, decisions, progress&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="30" y="170" width="270" height="125" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v34" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="264" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v34" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v33">
+          <mxGeometry x="234" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v35" value="&lt;b&gt;Custom gates and overrides&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/agents/*.agent.md]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;for example editorial-gate; stamped profile overrides&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="320" y="170" width="270" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v36" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="520" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v36" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v35">
+          <mxGeometry x="200" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v37" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="554" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v37" value="F11" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v35">
+          <mxGeometry x="234" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v38" value="&lt;b&gt;Domain skills&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/skills/*/SKILL.md]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;loaded when a task names them&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="320" y="290" width="270" height="90" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v39" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="554" y="282" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v39" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v38">
+          <mxGeometry x="234" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v40" value="&lt;b&gt;Verification hooks&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/factory/hooks/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;any executable .mjs or .sh file; runs on every edit&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="30" y="320" width="270" height="110" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v41" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
-          <mxGeometry x="264" y="312" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v41" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v40">
+          <mxGeometry x="234" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v42" value="&lt;b&gt;Source code and tests&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[workspace]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;edited and executed by the builder; inspected by the gates&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v29">
           <mxGeometry x="30" y="460" width="560" height="90" as="geometry"/>
@@ -277,8 +277,8 @@
         <mxCell id="A2-v45" value="&lt;b&gt;GitHub and marketplace&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[External]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plugin source and enterprise mirror; shipped settings track main, unpinned&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
           <mxGeometry x="430" y="900" width="330" height="110" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v46" value="F12" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="724" y="892" width="30" height="16" as="geometry"/>
+        <mxCell id="A2-v46" value="F12" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v45">
+          <mxGeometry x="294" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A2-e47" value="reads, edits and executes in the workspace" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="A2-v5" target="A2-v29">
           <mxGeometry relative="1" as="geometry">
@@ -319,50 +319,50 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A2-v55" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="A2-v55" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="800" y="860" width="300" height="190" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v56" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="810" y="868" width="280" height="16" as="geometry"/>
+        <mxCell id="A2-v56" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v55">
+          <mxGeometry x="10" y="8" width="280" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v57" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="812" y="894.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A2-v57" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A2-v55">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v58" value="Container in this repository" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="895" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v58" value="Container in this repository" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="35" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v59" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
-          <mxGeometry x="812" y="920.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A2-v59" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="A2-v55">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v60" value="External system or host capability" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="921" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v60" value="External system or host capability" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="61" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v61" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="812" y="946.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A2-v61" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A2-v55">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v62" value="Ownership boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="947" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v62" value="Ownership boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="87" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v63" value="" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="822" y="969.0" width="26" height="24" as="geometry"/>
+        <mxCell id="A2-v63" value="" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="A2-v55">
+          <mxGeometry x="22" y="109.0" width="26" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v64" value="File-based shared state" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="973" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v64" value="File-based shared state" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="113" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v65" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="818" y="999.0" width="34" height="16" as="geometry"/>
+        <mxCell id="A2-v65" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A2-v55">
+          <mxGeometry x="18" y="139.0" width="34" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-v66" value="Finding in 02-engineering-critique.md" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="999" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v66" value="Finding in 02-engineering-critique.md" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="139" width="220" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A2-f67" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="A2-f67" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="A2-v55">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="812" y="1033.0" as="sourcePoint"/>
-            <mxPoint x="858" y="1033.0" as="targetPoint"/>
+            <mxPoint x="12" y="173.0" as="sourcePoint"/>
+            <mxPoint x="58" y="173.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A2-v68" value="Call or data flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="870" y="1025" width="220" height="24" as="geometry"/>
+        <mxCell id="A2-v68" value="Call or data flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A2-v55">
+          <mxGeometry x="70" y="165" width="220" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="A2-v69" value="&lt;b&gt;How to read this view&lt;/b&gt;&lt;br&gt;&lt;br&gt;The host owns execution: it loads the four agent files, picks a model per agent, runs tools and calls the scope guard before each tool. The plugin owns prompts, skills and one script. The consuming repository owns its configuration and all state.&lt;br&gt;&lt;br&gt;The plan rule is copied into the repository because Copilot CLI does not discover it inside the plugin (ADR-0001, Spike 0)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="1130" y="860" width="550" height="150" as="geometry"/>
@@ -411,32 +411,32 @@
         <mxCell id="A3-v11" value="&lt;b&gt;Agent definitions and catalog entries&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Markdown prompts · catalog/agents.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;four roles unchanged; owner, tier, risk, contract version and evaluation status per agent&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v10">
           <mxGeometry x="30" y="50" width="590" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v12" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="562" y="42" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v12" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v11">
+          <mxGeometry x="532" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v13" value="&lt;b&gt;Contract schemas&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[JSON Schema · contracts/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plan header, task, DONE and escalation packets, verdict, catalog entry → F10&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v10">
           <mxGeometry x="30" y="170" width="285" height="105" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v14" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="279" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v14" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v13">
+          <mxGeometry x="249" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v15" value="&lt;b&gt;Model catalog and profiles&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[JSON · catalog/models.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;vendors and supported efforts; profiles tested against it → F06, F10&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v10">
           <mxGeometry x="335" y="170" width="285" height="105" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v16" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="584" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v16" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v15">
+          <mxGeometry x="249" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v17" value="&lt;b&gt;Deterministic toolchain&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Node.js scripts with JSON output]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plan-lint · factory-doctor · factory-verify · factory-scope-check → F05, F07, F08, F11&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v10">
           <mxGeometry x="30" y="300" width="590" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v18" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="584" y="292" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v18" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v17">
+          <mxGeometry x="554" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v19" value="&lt;b&gt;Platform skills&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Prompt skills]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;thin wrappers that run the toolchain and explain the result&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v10">
           <mxGeometry x="30" y="420" width="285" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v20" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="257" y="412" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v20" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v19">
+          <mxGeometry x="227" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v21" value="&lt;b&gt;Plan rule and templates&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Markdown]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;unchanged; consumer copies checked for drift&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
           <mxGeometry x="335" y="420" width="285" height="95" as="geometry"/>
@@ -444,14 +444,14 @@
         <mxCell id="A3-v22" value="&lt;b&gt;Policy engine (pre-tool hook)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Node.js modules · policy.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;fails closed for restricted roles; tool classes from captured payloads; protected control plane; declared, hashed, time-limited hooks → F01 to F04, F16&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v10">
           <mxGeometry x="30" y="540" width="400" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v23" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="372" y="532" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v23" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v22">
+          <mxGeometry x="342" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v24" value="&lt;b&gt;Hook SDK&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Node.js module]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;one payload parser for repository hooks → F10, F18&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v10">
           <mxGeometry x="450" y="540" width="170" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v25" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v10">
-          <mxGeometry x="584" y="532" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v25" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v24">
+          <mxGeometry x="134" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v26" value="Consuming repository &amp;middot; owner: consuming team" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="1090" y="130" width="670" height="680" as="geometry"/>
@@ -465,14 +465,14 @@
         <mxCell id="A3-v29" value="&lt;b&gt;Plans and evidence&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[docs/plans/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;lint-clean plans; per-task evidence; verdict blocks; recorded approvals → F05&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v26">
           <mxGeometry x="30" y="155" width="300" height="145" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v30" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
-          <mxGeometry x="272" y="147" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v30" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v29">
+          <mxGeometry x="242" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v31" value="&lt;b&gt;Repository catalog&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/factory/catalog.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;registers T3 gates, skills and hooks with owner and risk&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v26">
           <mxGeometry x="350" y="160" width="290" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v32" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
-          <mxGeometry x="604" y="152" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v32" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v31">
+          <mxGeometry x="254" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v33" value="&lt;b&gt;Domain gates and skills (T3)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/agents, .github/skills]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;registered; gates are read-only&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
           <mxGeometry x="350" y="275" width="290" height="85" as="geometry"/>
@@ -480,20 +480,20 @@
         <mxCell id="A3-v34" value="&lt;b&gt;Hook manifest and hooks&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/factory/hooks.json]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;listed hooks with SHA-256 and timeout → F03&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v26">
           <mxGeometry x="30" y="315" width="300" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v35" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
-          <mxGeometry x="272" y="307" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v35" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v34">
+          <mxGeometry x="242" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v36" value="&lt;b&gt;Builder worktrees&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.factory/wt/]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;one per parallel builder; merged after scope check → F09&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v26">
           <mxGeometry x="350" y="380" width="290" height="85" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v37" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
-          <mxGeometry x="604" y="372" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v37" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v36">
+          <mxGeometry x="254" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v38" value="&lt;b&gt;CODEOWNERS&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[.github/CODEOWNERS]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;human review for control-plane paths → F04, F15&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v26">
           <mxGeometry x="30" y="440" width="300" height="85" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v39" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
-          <mxGeometry x="294" y="432" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v39" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v38">
+          <mxGeometry x="264" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v40" value="&lt;b&gt;Source code and tests&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[workspace]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;edited by builders in worktrees; inspected by read-only gates&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A3-v26">
           <mxGeometry x="30" y="550" width="610" height="85" as="geometry"/>
@@ -501,29 +501,29 @@
         <mxCell id="A3-v41" value="&lt;b&gt;Model providers&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[External]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;allowed vendors per data classification&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
           <mxGeometry x="40" y="890" width="300" height="120" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v42" value="&lt;b&gt;CI pipeline&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[GitHub Actions]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;tests on three operating systems, plan-lint, scope check, Verify re-run, CodeQL → F13&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
+        <mxCell id="A3-v42" value="&lt;b&gt;Enterprise catalog&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Private marketplace]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;signed, attested releases pinned by commit; core plugin and T2 packs → F12&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="390" y="890" width="300" height="120" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v43" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="654" y="882" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v43" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v42">
+          <mxGeometry x="242" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v44" value="&lt;b&gt;Evaluation harness&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Golden tasks]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;every role and model in each profile; release thresholds → F06&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
+        <mxCell id="A3-v44" value="&lt;b&gt;CI pipeline&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[GitHub Actions]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;tests on three operating systems, plan-lint, scope check, Verify re-run, CodeQL → F13&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
           <mxGeometry x="740" y="890" width="300" height="120" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v45" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1004" y="882" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v45" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v44">
+          <mxGeometry x="264" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v46" value="&lt;b&gt;Evidence and audit store&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[CI artefacts, JSON Lines]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;who did what, with which model, under which task → F05, F14&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
-          <mxGeometry x="1090" y="880" width="300" height="140" as="geometry"/>
+        <mxCell id="A3-v46" value="&lt;b&gt;Evaluation harness&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Golden tasks]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;every role and model in each profile; release thresholds → F06&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="890" width="300" height="120" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v47" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1354" y="872" width="30" height="16" as="geometry"/>
+        <mxCell id="A3-v47" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v46">
+          <mxGeometry x="264" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v48" value="&lt;b&gt;Enterprise catalog&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Private marketplace]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;signed, attested releases pinned by commit; core plugin and T2 packs → F12&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1440" y="890" width="320" height="120" as="geometry"/>
+        <mxCell id="A3-v48" value="&lt;b&gt;Evidence and audit store&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[CI artefacts, JSON Lines]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;who did what, with which model, under which task → F05, F14&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="880" width="320" height="140" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v49" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1702" y="882" width="52" height="16" as="geometry"/>
+        <mxCell id="A3-v49" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v48">
+          <mxGeometry x="284" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A3-e50" value="reads, edits and executes (builders in worktrees)" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v5" target="A3-v26">
           <mxGeometry relative="1" as="geometry">
@@ -544,10 +544,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3-e53" value="runs declared hooks:&lt;br&gt;hash, timeout, minimal environment" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v22" target="A3-v34">
-          <mxGeometry relative="1" x="-0.45" as="geometry">
+        <mxCell id="A3-e53" value="runs declared hooks:&lt;br&gt;hash, timeout, minimal environment" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.95;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v22" target="A3-v34">
+          <mxGeometry relative="1" x="-0.47" as="geometry">
             <Array as="points">
-              <mxPoint x="620" y="840"/>
+              <mxPoint x="800" y="840"/>
               <mxPoint x="1065" y="840"/>
               <mxPoint x="1065" y="495"/>
             </Array>
@@ -561,69 +561,64 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3-e55" value="runs the same toolchain and policy tests" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.231;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v42" target="A3-v10">
-          <mxGeometry relative="1" x="-0.2" as="geometry"/>
+        <mxCell id="A3-e55" value="runs the same toolchain&lt;br&gt;and policy tests" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.0667;exitY=0;exitDx=0;exitDy=0;entryX=0.5692;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v44" target="A3-v10">
+          <mxGeometry relative="1" x="-0.35" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-e56" value="runs" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v42" target="A3-v44">
+        <mxCell id="A3-e56" value="runs" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v44" target="A3-v46">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-e57" value="uploads evidence and audit events" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v42" target="A3-v46">
+        <mxCell id="A3-e57" value="uploads evidence and audit events" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v44" target="A3-v48">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="540" y="1045"/>
-              <mxPoint x="1240" y="1045"/>
+              <mxPoint x="890" y="1045"/>
+              <mxPoint x="1600" y="1045"/>
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3-e58" value="distributes pinned, attested releases" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.92;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v48" target="A3-v10">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1600" y="862"/>
-              <mxPoint x="988" y="862"/>
-            </Array>
-          </mxGeometry>
+        <mxCell id="A3-e58" value="distributes pinned,&lt;br&gt;attested releases" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.2308;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v42" target="A3-v10">
+          <mxGeometry relative="1" x="-0.2" as="geometry"/>
         </mxCell>
         <mxCell id="A3-e59" value="allowed vendors only" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="A3-v9" target="A3-v41">
           <mxGeometry relative="1" x="0.3" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v60" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="A3-v60" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="40" y="1070" width="330" height="164" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v61" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1078" width="310" height="16" as="geometry"/>
+        <mxCell id="A3-v61" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A3-v60">
+          <mxGeometry x="10" y="8" width="310" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v62" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1104.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A3-v62" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A3-v60">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v63" value="Kept as is" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1105" width="250" height="24" as="geometry"/>
+        <mxCell id="A3-v63" value="Kept as is" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A3-v60">
+          <mxGeometry x="70" y="35" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v64" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1130.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A3-v64" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A3-v60">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v65" value="Changed (thick border, 'changed' tag)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1131" width="250" height="24" as="geometry"/>
+        <mxCell id="A3-v65" value="Changed (thick border, 'changed' tag)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A3-v60">
+          <mxGeometry x="70" y="61" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v66" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1156.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A3-v66" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A3-v60">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v67" value="New capability (grey fill, 'new' tag)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1157" width="250" height="24" as="geometry"/>
+        <mxCell id="A3-v67" value="New capability (grey fill, 'new' tag)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A3-v60">
+          <mxGeometry x="70" y="87" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v68" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1182.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A3-v68" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="A3-v60">
+          <mxGeometry x="12" y="112.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-v69" value="External system or host capability" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1183" width="250" height="24" as="geometry"/>
+        <mxCell id="A3-v69" value="External system or host capability" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A3-v60">
+          <mxGeometry x="70" y="113" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A3-f70" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="A3-f70" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="A3-v60">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="52" y="1217.0" as="sourcePoint"/>
-            <mxPoint x="98" y="1217.0" as="targetPoint"/>
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3-v71" value="Call or data flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1209" width="250" height="24" as="geometry"/>
+        <mxCell id="A3-v71" value="Call or data flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A3-v60">
+          <mxGeometry x="70" y="139" width="250" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="A3-v72" value="&lt;b&gt;What changes, in one paragraph&lt;/b&gt;&lt;br&gt;&lt;br&gt;The four roles and the plan protocol stay. The scope guard becomes a fail-closed policy engine, prompt-only checks become a deterministic toolchain, and contracts become schemas. Around the core, CI re-runs verification as the system of record, an evaluation harness tests every role on every model it may use, and an enterprise catalog distributes signed releases pinned by commit. See 04-current-vs-target.md." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="400" y="1070" width="640" height="166" as="geometry"/>
@@ -657,8 +652,8 @@
         <mxCell id="A4-v6" value="&lt;b&gt;Planner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;restates the goal, asks scout, fills the template, writes Given/When/Then, sizes tasks at five files or fewer&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
           <mxGeometry x="25" y="45" width="380" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v7" value="F07" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="369" y="37" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v7" value="F07" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v6">
+          <mxGeometry x="344" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v8" value="&lt;b&gt;Approval stop&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;stops for user review before dispatch (prompt instruction only)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
           <mxGeometry x="25" y="155" width="380" height="70" as="geometry"/>
@@ -666,11 +661,11 @@
         <mxCell id="A4-v9" value="&lt;b&gt;Dispatcher&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;next unticked task, 'report only'; up to three builders in parallel in one working tree&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
           <mxGeometry x="25" y="240" width="380" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v10" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="335" y="232" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v10" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v9">
+          <mxGeometry x="310" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v11" value="F09" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="369" y="232" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v11" value="F09" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v9">
+          <mxGeometry x="344" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v12" value="&lt;b&gt;Escalation resolver&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;decides from the packet; writes D-n (resolves E-n)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
           <mxGeometry x="25" y="350" width="380" height="70" as="geometry"/>
@@ -678,14 +673,14 @@
         <mxCell id="A4-v13" value="&lt;b&gt;Gate runner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;runs Gates: in order, reviewer by default; chooses which findings to accept&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
           <mxGeometry x="25" y="435" width="380" height="80" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v14" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="301" y="427" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v14" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v13">
+          <mxGeometry x="276" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v15" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="335" y="427" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v15" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v13">
+          <mxGeometry x="310" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v16" value="F19" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v5">
-          <mxGeometry x="369" y="427" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v16" value="F19" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v13">
+          <mxGeometry x="344" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v17" value="scout &amp;middot; service &amp;middot; read, search &amp;middot; subagent only" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A4-v4">
           <mxGeometry x="520" y="50" width="280" height="210" as="geometry"/>
@@ -702,14 +697,14 @@
         <mxCell id="A4-v21" value="&lt;b&gt;Skill loader&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;loads skills named on Skills:&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v20">
           <mxGeometry x="20" y="45" width="240" height="65" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v22" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v20">
-          <mxGeometry x="224" y="37" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v22" value="F08" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v21">
+          <mxGeometry x="204" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v23" value="&lt;b&gt;Task loop&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;read, change, run Verify; at most two fix attempts&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v20">
           <mxGeometry x="20" y="125" width="240" height="75" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v24" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v20">
-          <mxGeometry x="224" y="117" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v24" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v23">
+          <mxGeometry x="204" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v25" value="&lt;b&gt;Escalation packet&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;eight triggers; BLOCKED T-n&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v20">
           <mxGeometry x="20" y="215" width="240" height="65" as="geometry"/>
@@ -717,8 +712,8 @@
         <mxCell id="A4-v26" value="&lt;b&gt;Model fallback (every agent)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;three vendors per role; effort per role; runtime model not recorded&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v4">
           <mxGeometry x="850" y="50" width="230" height="110" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v27" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v4">
-          <mxGeometry x="1044" y="42" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v27" value="F06" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v26">
+          <mxGeometry x="194" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v28" value="&lt;b&gt;Plan contract v1&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;Factory-Contract: v1; nine sections; Gates: and Skills: fields&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v4">
           <mxGeometry x="850" y="180" width="230" height="100" as="geometry"/>
@@ -738,8 +733,8 @@
         <mxCell id="A4-v33" value="&lt;b&gt;Verdict&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;up to eight findings; SHIP or FIX FIRST&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v29">
           <mxGeometry x="20" y="188" width="190" height="68" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v34" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v29">
-          <mxGeometry x="174" y="180" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v34" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v33">
+          <mxGeometry x="154" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v35" value="Shared platform services" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A4-v4">
           <mxGeometry x="30" y="630" width="1050" height="180" as="geometry"/>
@@ -747,8 +742,8 @@
         <mxCell id="A4-v36" value="&lt;b&gt;Plan file&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[docs/plans]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;single writer in orchestrated mode; escalations, decisions, progress&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="A4-v35">
           <mxGeometry x="25" y="30" width="210" height="140" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v37" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v35">
-          <mxGeometry x="199" y="22" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v37" value="F05" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v36">
+          <mxGeometry x="174" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v38" value="scope guard internals &amp;middot; scripts/guard-scope.mjs (210 lines)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A4-v35">
           <mxGeometry x="260" y="30" width="770" height="140" as="geometry"/>
@@ -756,38 +751,38 @@
         <mxCell id="A4-v39" value="&lt;b&gt;Payload normaliser&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;nine places for the agent name; JSON-string arguments&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
           <mxGeometry x="15" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v40" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="85" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v40" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v39">
+          <mxGeometry x="70" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v41" value="F16" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="119" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v41" value="F16" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v39">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v42" value="&lt;b&gt;Tool classifier&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;keyword regex on the tool name&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
           <mxGeometry x="165" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v43" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="269" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v43" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v42">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v44" value="&lt;b&gt;Path extractor&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;12 keys; two patch formats&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
           <mxGeometry x="315" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v45" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="419" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v45" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v44">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v46" value="&lt;b&gt;Role policy&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;architect: docs/plans; parallel builder: task files&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
           <mxGeometry x="465" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v47" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="535" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v47" value="F02" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v46">
+          <mxGeometry x="70" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v48" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="569" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v48" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v46">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v49" value="&lt;b&gt;Hook runner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;executable .mjs and .sh; no timeout&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
           <mxGeometry x="615" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v50" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v38">
-          <mxGeometry x="719" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v50" value="F03" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v49">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v51" value="Use-case-specific (T3) &amp;middot; examples/rajc-article-factory/.github/ &amp;middot; owner: domain team" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="1180" y="130" width="580" height="560" as="geometry"/>
@@ -798,20 +793,20 @@
         <mxCell id="A4-v53" value="&lt;b&gt;editorial-gate&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Custom gate · read, search, execute]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;executive clarity, evidence discipline, 28 style rules; verdict uses hyphen separators&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
           <mxGeometry x="30" y="170" width="520" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v54" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
-          <mxGeometry x="480" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v54" value="F04" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v53">
+          <mxGeometry x="450" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v55" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
-          <mxGeometry x="514" y="162" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v55" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v53">
+          <mxGeometry x="484" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v56" value="&lt;b&gt;check-article.mjs&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Domain hook and CLI]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;front-matter and style checks; previews single replacements; misses multi-edit payloads&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
           <mxGeometry x="30" y="310" width="520" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v57" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
-          <mxGeometry x="480" y="302" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v57" value="F10" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v56">
+          <mxGeometry x="450" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v58" value="F18" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v51">
-          <mxGeometry x="514" y="302" width="30" height="16" as="geometry"/>
+        <mxCell id="A4-v58" value="F18" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v56">
+          <mxGeometry x="484" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v59" value="Proves the four extension points without editing core files; a test keeps domain terms out of the core." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="A4-v51">
           <mxGeometry x="120" y="450" width="430" height="90" as="geometry"/>
@@ -828,32 +823,32 @@
         <mxCell id="A4-e63" value="plan + task,&lt;br&gt;report only" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v9" target="A4-v23">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="518" y="467"/>
-              <mxPoint x="518" y="582"/>
+              <mxPoint x="540" y="467"/>
+              <mxPoint x="540" y="582"/>
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="A4-e64" value="DONE or BLOCKED" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v25" target="A4-v12">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="540" y="667"/>
-              <mxPoint x="540" y="565"/>
+              <mxPoint x="518" y="667"/>
+              <mxPoint x="518" y="565"/>
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A4-e65" value="plan path" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v13" target="A4-v29">
+        <mxCell id="A4-e65" value="plan path" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v13" target="A4-v29">
           <mxGeometry relative="1" x="0.6" as="geometry">
             <Array as="points">
-              <mxPoint x="209" y="735"/>
-              <mxPoint x="1005" y="735"/>
+              <mxPoint x="361" y="728"/>
+              <mxPoint x="1005" y="728"/>
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A4-e66" value="plan path (Gates: editorial-gate, reviewer)" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v13" target="A4-v53">
+        <mxCell id="A4-e66" value="plan path (Gates: editorial-gate, reviewer)" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A4-v13" target="A4-v53">
           <mxGeometry relative="1" x="-0.35" as="geometry">
             <Array as="points">
-              <mxPoint x="361" y="747"/>
-              <mxPoint x="1160" y="747"/>
+              <mxPoint x="209" y="748"/>
+              <mxPoint x="1160" y="748"/>
               <mxPoint x="1160" y="357"/>
             </Array>
           </mxGeometry>
@@ -882,59 +877,59 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A4-v71" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="A4-v71" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="1480" y="720" width="280" height="216" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v72" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1490" y="728" width="260" height="16" as="geometry"/>
+        <mxCell id="A4-v72" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="10" y="8" width="260" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v73" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="754.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A4-v73" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v74" value="Responsibility or element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="755" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v74" value="Responsibility or element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="35" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v75" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="780.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A4-v75" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v76" value="Agent and its responsibilities" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="781" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v76" value="Agent and its responsibilities" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="61" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v77" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="806.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A4-v77" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v78" value="Tier boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="807" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v78" value="Tier boundary" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="87" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v79" value="" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1502" y="829.0" width="26" height="24" as="geometry"/>
+        <mxCell id="A4-v79" value="" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="22" y="109.0" width="26" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v80" value="File-based shared state" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="833" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v80" value="File-based shared state" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="113" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v81" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1498" y="859.0" width="34" height="16" as="geometry"/>
+        <mxCell id="A4-v81" value="F01" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A4-v71">
+          <mxGeometry x="18" y="139.0" width="34" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-v82" value="Finding in 02-engineering-critique.md" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="859" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v82" value="Finding in 02-engineering-critique.md" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="139" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-f83" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="A4-f83" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="A4-v71">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1492" y="893.0" as="sourcePoint"/>
-            <mxPoint x="1538" y="893.0" as="targetPoint"/>
+            <mxPoint x="12" y="173.0" as="sourcePoint"/>
+            <mxPoint x="58" y="173.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A4-v84" value="Request or call" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="885" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v84" value="Request or call" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="165" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A4-f85" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+        <mxCell id="A4-f85" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="A4-v71">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1492" y="919.0" as="sourcePoint"/>
-            <mxPoint x="1538" y="919.0" as="targetPoint"/>
+            <mxPoint x="12" y="199.0" as="sourcePoint"/>
+            <mxPoint x="58" y="199.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A4-v86" value="Response or load" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="911" width="200" height="24" as="geometry"/>
+        <mxCell id="A4-v86" value="Response or load" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A4-v71">
+          <mxGeometry x="70" y="191" width="200" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="A4-v87" value="&lt;font color=&quot;#616161&quot;&gt;Builder Factory architecture review · Diagram A, page 4 of 7 · Source: raj-champaneriya-ibm/builder-factory @ 21632f3 (2026-12-06) · Companion text: 03-agent-architecture-and-distribution.md §3&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
           <mxGeometry x="40" y="1006" width="1720" height="20" as="geometry"/>
@@ -965,20 +960,20 @@
         <mxCell id="A5-v6" value="&lt;b&gt;Planner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;restates the goal, asks scout, fills the template; runs plan-lint before asking for approval&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v5">
           <mxGeometry x="25" y="45" width="380" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v7" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v5">
-          <mxGeometry x="347" y="37" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v7" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v6">
+          <mxGeometry x="322" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v8" value="&lt;b&gt;Approval stop&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;approval recorded as a decision-log entry or pull-request review&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v5">
           <mxGeometry x="25" y="155" width="380" height="70" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v9" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v5">
-          <mxGeometry x="347" y="147" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v9" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v8">
+          <mxGeometry x="322" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v10" value="&lt;b&gt;Dispatcher&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;one worktree per builder; merges in task order; factory-scope-check after each merge&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v5">
           <mxGeometry x="25" y="240" width="380" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v11" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v5">
-          <mxGeometry x="347" y="232" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v11" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v10">
+          <mxGeometry x="322" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v12" value="&lt;b&gt;Escalation resolver&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;schema-valid packets; D-n (resolves E-n)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A5-v5">
           <mxGeometry x="25" y="350" width="380" height="70" as="geometry"/>
@@ -986,8 +981,8 @@
         <mxCell id="A5-v13" value="&lt;b&gt;Gate runner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;unresolved gate blocks; verdict schema; FIX FIRST needs a recorded human override&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v5">
           <mxGeometry x="25" y="435" width="380" height="80" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v14" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v5">
-          <mxGeometry x="347" y="427" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v14" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v13">
+          <mxGeometry x="322" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v15" value="scout &amp;middot; service &amp;middot; read, search &amp;middot; subagent only" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A5-v4">
           <mxGeometry x="520" y="50" width="280" height="210" as="geometry"/>
@@ -1004,14 +999,14 @@
         <mxCell id="A5-v19" value="&lt;b&gt;Skill loader&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;missing skill is escalation trigger 9&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v18">
           <mxGeometry x="20" y="45" width="240" height="65" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v20" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v18">
-          <mxGeometry x="202" y="37" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v20" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v19">
+          <mxGeometry x="182" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v21" value="&lt;b&gt;Task loop&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;runs factory-verify, which records evidence&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v18">
           <mxGeometry x="20" y="125" width="240" height="75" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v22" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v18">
-          <mxGeometry x="202" y="117" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v22" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v21">
+          <mxGeometry x="182" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v23" value="&lt;b&gt;Escalation packet&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;nine triggers; packet schema&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A5-v18">
           <mxGeometry x="20" y="215" width="240" height="65" as="geometry"/>
@@ -1019,14 +1014,14 @@
         <mxCell id="A5-v24" value="&lt;b&gt;Deterministic toolchain&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Node.js]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plan-lint · factory-doctor · factory-verify · factory-scope-check&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A5-v4">
           <mxGeometry x="850" y="50" width="230" height="110" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v25" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v4">
-          <mxGeometry x="1044" y="42" width="30" height="16" as="geometry"/>
+        <mxCell id="A5-v25" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v24">
+          <mxGeometry x="194" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v26" value="&lt;b&gt;Contracts and catalog&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[JSON Schema]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;task, packets, verdict, catalog entry; model catalog&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A5-v4">
           <mxGeometry x="850" y="180" width="230" height="100" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v27" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v4">
-          <mxGeometry x="1044" y="172" width="30" height="16" as="geometry"/>
+        <mxCell id="A5-v27" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v26">
+          <mxGeometry x="194" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v28" value="reviewer &amp;middot; default gate&lt;br&gt;read-only sandbox" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A5-v4">
           <mxGeometry x="850" y="310" width="230" height="270" as="geometry"/>
@@ -1037,14 +1032,14 @@
         <mxCell id="A5-v30" value="&lt;b&gt;Acceptance runner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;runs tests in a read-only container&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v28">
           <mxGeometry x="20" y="118" width="190" height="60" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v31" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v28">
-          <mxGeometry x="152" y="110" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v31" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v30">
+          <mxGeometry x="132" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v32" value="&lt;b&gt;Verdict&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;fenced JSON verdict block, schema-checked&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v28">
           <mxGeometry x="20" y="188" width="190" height="68" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v33" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v28">
-          <mxGeometry x="152" y="180" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v33" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v32">
+          <mxGeometry x="132" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v34" value="Shared platform services" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A5-v4">
           <mxGeometry x="30" y="630" width="1050" height="180" as="geometry"/>
@@ -1052,8 +1047,8 @@
         <mxCell id="A5-v35" value="&lt;b&gt;Plan file and evidence&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[docs/plans]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;per-task evidence records and verdicts; single writer&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v34">
           <mxGeometry x="25" y="30" width="210" height="140" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v36" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v34">
-          <mxGeometry x="177" y="22" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v36" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v35">
+          <mxGeometry x="152" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v37" value="policy engine &amp;middot; scripts/lib/ &amp;middot; policy.json" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A5-v34">
           <mxGeometry x="260" y="30" width="770" height="140" as="geometry"/>
@@ -1061,32 +1056,32 @@
         <mxCell id="A5-v38" value="&lt;b&gt;Host adapters&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;built from captured payload fixtures per host version&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v37">
           <mxGeometry x="15" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v39" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v37">
-          <mxGeometry x="97" y="27" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v39" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v38">
+          <mxGeometry x="82" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v40" value="&lt;b&gt;Tool-class table&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;read, write, execute; unknown counts as write&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A5-v37">
           <mxGeometry x="165" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v41" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v37">
-          <mxGeometry x="269" y="27" width="30" height="16" as="geometry"/>
+        <mxCell id="A5-v41" value="new" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v40">
+          <mxGeometry x="104" y="-8" width="30" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v42" value="&lt;b&gt;Path extraction&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;all patch directives; parse errors deny&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v37">
           <mxGeometry x="315" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v43" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v37">
-          <mxGeometry x="397" y="27" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v43" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v42">
+          <mxGeometry x="82" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v44" value="&lt;b&gt;Role and path policy&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;protected control plane; gates never write&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v37">
           <mxGeometry x="465" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v45" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v37">
-          <mxGeometry x="547" y="27" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v45" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v44">
+          <mxGeometry x="82" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v46" value="&lt;b&gt;Hook runner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;manifest, SHA-256, timeout, minimal environment&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v37">
           <mxGeometry x="615" y="35" width="140" height="95" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v47" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v37">
-          <mxGeometry x="697" y="27" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v47" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v46">
+          <mxGeometry x="82" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v48" value="Use-case-specific (T3) &amp;middot; examples/rajc-article-factory/.github/ &amp;middot; owner: domain team" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#424242;strokeWidth=1;dashed=1;dashPattern=8 4;fontColor=#424242;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="1180" y="130" width="580" height="560" as="geometry"/>
@@ -1097,14 +1092,14 @@
         <mxCell id="A5-v50" value="&lt;b&gt;editorial-gate&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Custom gate · read-only, registered in the catalog]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;same checks; emits the schema-checked verdict block&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v48">
           <mxGeometry x="30" y="170" width="520" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v51" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v48">
-          <mxGeometry x="492" y="162" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v51" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v50">
+          <mxGeometry x="462" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v52" value="&lt;b&gt;check-article.mjs&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Domain hook and CLI · listed in the hook manifest with its hash]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;uses the Hook SDK; handles multi-edit payloads; skips fenced code&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v48">
           <mxGeometry x="30" y="310" width="520" height="115" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v53" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v48">
-          <mxGeometry x="492" y="302" width="52" height="16" as="geometry"/>
+        <mxCell id="A5-v53" value="changed" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v52">
+          <mxGeometry x="462" y="-8" width="52" height="16" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v54" value="Proves the four extension points without editing core files; a test keeps domain terms out of the core. In the target each T3 item has a catalog entry with owner and risk." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="A5-v48">
           <mxGeometry x="120" y="450" width="430" height="90" as="geometry"/>
@@ -1121,32 +1116,32 @@
         <mxCell id="A5-e58" value="plan + task,&lt;br&gt;report only" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v10" target="A5-v21">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="518" y="467"/>
-              <mxPoint x="518" y="582"/>
+              <mxPoint x="540" y="467"/>
+              <mxPoint x="540" y="582"/>
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="A5-e59" value="DONE or BLOCKED" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v23" target="A5-v12">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="540" y="667"/>
-              <mxPoint x="540" y="565"/>
+              <mxPoint x="518" y="667"/>
+              <mxPoint x="518" y="565"/>
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A5-e60" value="plan path" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v13" target="A5-v28">
+        <mxCell id="A5-e60" value="plan path" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v13" target="A5-v28">
           <mxGeometry relative="1" x="0.6" as="geometry">
             <Array as="points">
-              <mxPoint x="209" y="735"/>
-              <mxPoint x="1005" y="735"/>
+              <mxPoint x="361" y="728"/>
+              <mxPoint x="1005" y="728"/>
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A5-e61" value="plan path (Gates: editorial-gate, reviewer)" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v13" target="A5-v50">
+        <mxCell id="A5-e61" value="plan path (Gates: editorial-gate, reviewer)" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A5-v13" target="A5-v50">
           <mxGeometry relative="1" x="-0.35" as="geometry">
             <Array as="points">
-              <mxPoint x="361" y="747"/>
-              <mxPoint x="1160" y="747"/>
+              <mxPoint x="209" y="748"/>
+              <mxPoint x="1160" y="748"/>
               <mxPoint x="1160" y="357"/>
             </Array>
           </mxGeometry>
@@ -1175,53 +1170,53 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A5-v66" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="A5-v66" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="1480" y="720" width="280" height="190" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v67" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1490" y="728" width="260" height="16" as="geometry"/>
+        <mxCell id="A5-v67" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="A5-v66">
+          <mxGeometry x="10" y="8" width="260" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v68" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="754.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A5-v68" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="A5-v66">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v69" value="Kept as is" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="755" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v69" value="Kept as is" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="35" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v70" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="780.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A5-v70" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="A5-v66">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v71" value="Changed" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="781" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v71" value="Changed" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="61" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v72" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="806.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A5-v72" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="A5-v66">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v73" value="New" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="807" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v73" value="New" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="87" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v74" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1492" y="832.0" width="46" height="18" as="geometry"/>
+        <mxCell id="A5-v74" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="A5-v66">
+          <mxGeometry x="12" y="112.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-v75" value="Agent and its responsibilities" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="833" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v75" value="Agent and its responsibilities" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="113" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-f76" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="A5-f76" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="A5-v66">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1492" y="867.0" as="sourcePoint"/>
-            <mxPoint x="1538" y="867.0" as="targetPoint"/>
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A5-v77" value="Request or call" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="859" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v77" value="Request or call" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="139" width="200" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="A5-f78" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+        <mxCell id="A5-f78" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="A5-v66">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1492" y="893.0" as="sourcePoint"/>
-            <mxPoint x="1538" y="893.0" as="targetPoint"/>
+            <mxPoint x="12" y="173.0" as="sourcePoint"/>
+            <mxPoint x="58" y="173.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="A5-v79" value="Response or load" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1550" y="885" width="200" height="24" as="geometry"/>
+        <mxCell id="A5-v79" value="Response or load" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="A5-v66">
+          <mxGeometry x="70" y="165" width="200" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="A5-v80" value="&lt;font color=&quot;#616161&quot;&gt;Builder Factory architecture review · Diagram A, page 5 of 7 · Source: raj-champaneriya-ibm/builder-factory @ 21632f3 (2026-12-06) · Companion text: 03-agent-architecture-and-distribution.md §6, 04-current-vs-target.md&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
           <mxGeometry x="40" y="1006" width="1720" height="20" as="geometry"/>

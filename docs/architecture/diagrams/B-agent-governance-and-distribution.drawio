@@ -215,53 +215,53 @@
         <mxCell id="B1-e70" value="promote on&lt;br&gt;second use" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="B1-v48" target="B1-v29">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v71" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="B1-v71" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="40" y="1140" width="330" height="190" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v72" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="50" y="1148" width="310" height="16" as="geometry"/>
+        <mxCell id="B1-v72" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="B1-v71">
+          <mxGeometry x="10" y="8" width="310" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v73" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1174.0" width="46" height="18" as="geometry"/>
+        <mxCell id="B1-v73" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="B1-v71">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v74" value="Ownership tier" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1175" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v74" value="Ownership tier" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="35" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v75" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
-          <mxGeometry x="52" y="1200.0" width="46" height="18" as="geometry"/>
+        <mxCell id="B1-v75" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="B1-v71">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v76" value="Proposed component" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1201" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v76" value="Proposed component" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="61" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v77" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="56" y="1224.0" width="38" height="22" as="geometry"/>
+        <mxCell id="B1-v77" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="B1-v71">
+          <mxGeometry x="16" y="84.0" width="38" height="22" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v78" value="Human approval checkpoint" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1227" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v78" value="Human approval checkpoint" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="87" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v79" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="1">
-          <mxGeometry x="56" y="1250.0" width="38" height="22" as="geometry"/>
+        <mxCell id="B1-v79" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="B1-v71">
+          <mxGeometry x="16" y="110.0" width="38" height="22" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-v80" value="Automated blocking checkpoint (human review added where noted)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1253" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v80" value="Automated blocking checkpoint (human review added where noted)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="113" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-f81" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="B1-f81" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="B1-v71">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="52" y="1287.0" as="sourcePoint"/>
-            <mxPoint x="98" y="1287.0" as="targetPoint"/>
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="B1-v82" value="Distribution flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1279" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v82" value="Distribution flow" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="139" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B1-f83" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+        <mxCell id="B1-f83" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="B1-v71">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="52" y="1313.0" as="sourcePoint"/>
-            <mxPoint x="98" y="1313.0" as="targetPoint"/>
+            <mxPoint x="12" y="173.0" as="sourcePoint"/>
+            <mxPoint x="58" y="173.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="B1-v84" value="Discovery or promotion" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="1305" width="250" height="24" as="geometry"/>
+        <mxCell id="B1-v84" value="Discovery or promotion" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B1-v71">
+          <mxGeometry x="70" y="165" width="250" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="B1-v85" value="&lt;b&gt;Checkpoints&lt;/b&gt;&lt;br&gt;&lt;br&gt;G0 qualify the use case and assign tier and risk &amp;middot; G1 approve the design &amp;middot; G2 contract conformance (schemas, plan-lint, scope check) &amp;middot; G3 evaluation thresholds per role and model &amp;middot; G4 security assessment &amp;middot; G5 release authorisation &amp;middot; G6 promotion through rollout rings. G7 retirement follows the deprecation window shown in B2.&lt;br&gt;&lt;br&gt;&lt;b&gt;Rule of thumb&lt;/b&gt;&lt;br&gt;&lt;br&gt;Platform-owned capabilities change centrally and reach repositories only through pinned releases. Domain-owned agents change in their repository, but must conform to the same contracts and appear in the catalog so other teams can find and reuse them instead of rebuilding them." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="400" y="1140" width="1480" height="170" as="geometry"/>
@@ -411,47 +411,47 @@
         <mxCell id="B2-v43" value="&lt;b&gt;Risk tiers&lt;/b&gt;&lt;br&gt;&lt;br&gt;R0 read-only advisor (scout) &amp;middot; R1 advisory gate, sandboxed (reviewer, editorial-gate once sandboxed) &amp;middot; R2 repository writer (builder) &amp;middot; R3 orchestrator or control plane (architect, policy engine, repository hooks) &amp;middot; R4 external side effects (none today). Raise one tier for sensitive data or auto-approved sessions." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
           <mxGeometry x="950" y="672" width="790" height="96" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v44" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+        <mxCell id="B2-v44" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
           <mxGeometry x="40" y="860" width="330" height="164" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v45" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="50" y="868" width="310" height="16" as="geometry"/>
+        <mxCell id="B2-v45" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="B2-v44">
+          <mxGeometry x="10" y="8" width="310" height="16" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v46" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="52" y="894.0" width="46" height="18" as="geometry"/>
+        <mxCell id="B2-v46" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="B2-v44">
+          <mxGeometry x="12" y="34.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v47" value="Existing or domain-owned element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="895" width="250" height="24" as="geometry"/>
+        <mxCell id="B2-v47" value="Existing or domain-owned element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B2-v44">
+          <mxGeometry x="70" y="35" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v48" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="52" y="920.0" width="46" height="18" as="geometry"/>
+        <mxCell id="B2-v48" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="B2-v44">
+          <mxGeometry x="12" y="60.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v49" value="Changed core element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="921" width="250" height="24" as="geometry"/>
+        <mxCell id="B2-v49" value="Changed core element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B2-v44">
+          <mxGeometry x="70" y="61" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v50" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="1">
-          <mxGeometry x="52" y="946.0" width="46" height="18" as="geometry"/>
+        <mxCell id="B2-v50" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#E6E6E6;" vertex="1" parent="B2-v44">
+          <mxGeometry x="12" y="86.0" width="46" height="18" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-v51" value="Proposed element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="947" width="250" height="24" as="geometry"/>
+        <mxCell id="B2-v51" value="Proposed element" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B2-v44">
+          <mxGeometry x="70" y="87" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-f52" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="1">
+        <mxCell id="B2-f52" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="B2-v44">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="52" y="981.0" as="sourcePoint"/>
-            <mxPoint x="98" y="981.0" as="targetPoint"/>
+            <mxPoint x="12" y="121.0" as="sourcePoint"/>
+            <mxPoint x="58" y="121.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="B2-v53" value="Pins or owns" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="973" width="250" height="24" as="geometry"/>
+        <mxCell id="B2-v53" value="Pins or owns" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B2-v44">
+          <mxGeometry x="70" y="113" width="250" height="24" as="geometry"/>
         </mxCell>
-        <mxCell id="B2-f54" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+        <mxCell id="B2-f54" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="B2-v44">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="52" y="1007.0" as="sourcePoint"/>
-            <mxPoint x="98" y="1007.0" as="targetPoint"/>
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell id="B2-v55" value="Implements, conforms or depends" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="110" y="999" width="250" height="24" as="geometry"/>
+        <mxCell id="B2-v55" value="Implements, conforms or depends" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="B2-v44">
+          <mxGeometry x="70" y="139" width="250" height="24" as="geometry"/>
         </mxCell>
         <mxCell id="B2-v56" value="&lt;font color=&quot;#616161&quot;&gt;Builder Factory architecture review · Diagram B, page 2 of 2 · Source: raj-champaneriya-ibm/builder-factory @ 21632f3 (2026-12-06) · Companion text: 03-agent-architecture-and-distribution.md §6.5, 05-agent-governance-framework.md §3, §9&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
           <mxGeometry x="40" y="1046" width="1720" height="20" as="geometry"/>
