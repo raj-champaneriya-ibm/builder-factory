@@ -1,0 +1,433 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="drawio" agent="builder-factory architecture review" version="24.7.17" type="device" compressed="false">
+  <diagram name="C1 · Agent DevSecOps lifecycle" id="C1">
+    <mxGraphModel dx="2300" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2300" pageHeight="1060" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="C1-v1" value="C1 · Agent DevSecOps lifecycle: one pipeline, two tracks" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=20;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="22" width="1840" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v2" value="Controls are built into every stage. The foundational track (T1 core and T2 packs) and the use-case-specific track (T3) share stages, tools and evidence; they differ in approvals and coordination." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#424242;" vertex="1" parent="1">
+          <mxGeometry x="40" y="58" width="1840" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v3" value="PROPOSED FRAMEWORK" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="26" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v4" value="PLAN" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="230" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v5" value="DESIGN" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="400" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v6" value="DEVELOP" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="570" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v7" value="BUILD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v8" value="TEST" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="910" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v9" value="SECURITY VALIDATION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v10" value="GOVERNANCE APPROVAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v11" value="RELEASE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v12" value="DEPLOY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v13" value="OPERATE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v14" value="MONITOR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1930" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v15" value="IMPROVE / RETIRE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#FFFFFF;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2100" y="130" width="160" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-f16" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="188" as="sourcePoint"/>
+            <mxPoint x="2260" y="188" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1-v17" value="G0" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="275" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v18" value="G1" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="445" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v19" value="G2" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="916" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v20" value="G3" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="994" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v21" value="G4" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="1125" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v22" value="G5" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1295" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v23" value="G6" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1635" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v24" value="G7" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="2145" y="200" width="70" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v25" value="&lt;b&gt;Gates&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="205" width="180" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v26" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="255" width="2220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v27" value="&lt;b&gt;Foundational agents&lt;br&gt;T1 core and T2 packs&lt;br&gt;&lt;font color='#424242'&gt;platform pipeline&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#9E9E9E;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="255" width="180" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v28" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="2220" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v29" value="&lt;b&gt;Use-case-specific agents&lt;br&gt;T3&lt;br&gt;&lt;font color='#424242'&gt;repository pipeline&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#9E9E9E;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="180" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v30" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="565" width="2220" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v31" value="&lt;b&gt;Evidence and audit trail&lt;br&gt;&lt;font color='#424242'&gt;CI artefacts, retained&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#9E9E9E;align=left;spacingLeft=10;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="565" width="180" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v32" value="&amp;bull; use-case brief&lt;br&gt;&amp;bull; catalog search for similar agents&lt;br&gt;&amp;bull; plan from the template" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v33" value="&amp;bull; domain brief&lt;br&gt;&amp;bull; reuse check in the catalog" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v34" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="344" y="260" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v35" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="344" y="425" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v36" value="plan file, search result" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="242" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v37" value="&amp;bull; ADR and threat-model delta&lt;br&gt;&amp;bull; contract schemas&lt;br&gt;&amp;bull; risk tier assigned" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v38" value="&amp;bull; design note&lt;br&gt;&amp;bull; risk tier&lt;br&gt;&amp;bull; verdict contract" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v39" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="514" y="260" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v40" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="514" y="425" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v41" value="ADR, schemas" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="412" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v42" value="&amp;bull; branch per plan&lt;br&gt;&amp;bull; commit per task with Plan-Task trailer&lt;br&gt;&amp;bull; plan-lint&lt;br&gt;&amp;bull; pre-commit secret scan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="570" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v43" value="&amp;bull; same workflow in the consuming repository&lt;br&gt;&amp;bull; core pinned by commit" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="570" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v44" value="commits with trailers" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="582" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v45" value="&amp;bull; syntax check&lt;br&gt;&amp;bull; frontmatter and catalog lint&lt;br&gt;&amp;bull; zero-dependency check&lt;br&gt;&amp;bull; package" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="740" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v46" value="&amp;bull; frontmatter and catalog lint&lt;br&gt;&amp;bull; hook manifest hashes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="740" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v47" value="build log, file hashes" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="752" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v48" value="&amp;bull; unit and contract tests on 3 OS&lt;br&gt;&amp;bull; scope check per task&lt;br&gt;&amp;bull; Verify re-run&lt;br&gt;&amp;bull; evaluations per role and model" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="910" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v49" value="&amp;bull; gate conformance (verdict schema)&lt;br&gt;&amp;bull; hook unit tests&lt;br&gt;&amp;bull; domain golden cases" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="910" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v50" value="test reports, evidence, evaluation report" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="922" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v51" value="&amp;bull; CodeQL&lt;br&gt;&amp;bull; secret scanning&lt;br&gt;&amp;bull; permission matrix&lt;br&gt;&amp;bull; injection suite&lt;br&gt;&amp;bull; data-leakage tests" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v52" value="&amp;bull; secret scanning&lt;br&gt;&amp;bull; hook review when hooks change&lt;br&gt;&amp;bull; injection cases for gates" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v53" value="scan reports" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1092" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v54" value="&amp;bull; release record&lt;br&gt;&amp;bull; platform lead + security&lt;br&gt;&amp;bull; governance board for R3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v55" value="&amp;bull; domain owner via CODEOWNERS&lt;br&gt;&amp;bull; platform review for R2+" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v56" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1364" y="260" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v57" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1364" y="425" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v58" value="release record, approvals" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1262" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v59" value="&amp;bull; signed tag&lt;br&gt;&amp;bull; SBOM&lt;br&gt;&amp;bull; provenance attestation&lt;br&gt;&amp;bull; changelog" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v60" value="&amp;bull; protected-branch merge&lt;br&gt;&amp;bull; catalog entry updated" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v61" value="tag, SBOM, attestation" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1432" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v62" value="&amp;bull; catalog pinned by commit&lt;br&gt;&amp;bull; rings: canary, pilot, general availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v63" value="&amp;bull; repository by repository&lt;br&gt;&amp;bull; doctor and plan-lint on upgrade" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v64" value="human (GA)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1674" y="260" width="70" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v65" value="human (GA)" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1674" y="425" width="70" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v66" value="catalog diff, ring status" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1602" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v67" value="&amp;bull; kill switch ready&lt;br&gt;&amp;bull; on-call&lt;br&gt;&amp;bull; consumer doctor runs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v68" value="&amp;bull; owner on call for domain gates" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v69" value="doctor reports" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1772" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v70" value="&amp;bull; audit events and KPIs&lt;br&gt;&amp;bull; scheduled evaluations&lt;br&gt;&amp;bull; drift detection" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1930" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v71" value="&amp;bull; gate outcome rates&lt;br&gt;&amp;bull; false SHIP checks" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1930" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v72" value="dashboards, alerts" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="1942" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v73" value="&amp;bull; post-incident review&lt;br&gt;&amp;bull; regression test&lt;br&gt;&amp;bull; deprecation window" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2100" y="268" width="160" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v74" value="&amp;bull; promote to T2 on second use&lt;br&gt;&amp;bull; retire through the checklist" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2100" y="433" width="160" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v75" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="2214" y="260" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v76" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="2214" y="425" width="40" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v77" value="decision-log entries, post-incident review" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;fontSize=10;spacingTop=26;" vertex="1" parent="1">
+          <mxGeometry x="2112" y="577" width="136" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-f78" value="evaluation failure: remove the model from the role's fallback list and update the profile" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990.0" y="705" as="sourcePoint"/>
+            <mxPoint x="480.0" y="705" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="990.0" y="735"/>
+              <mxPoint x="480.0" y="735"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1-f79" value="incidents, KPI drift, lessons and deprecations become new plans" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2180.0" y="705" as="sourcePoint"/>
+            <mxPoint x="310.0" y="705" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="2180.0" y="770"/>
+              <mxPoint x="310.0" y="770"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1-v80" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="800" width="330" height="164" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v81" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="C1-v80">
+          <mxGeometry x="10" y="8" width="310" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v82" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="C1-v80">
+          <mxGeometry x="16" y="32.0" width="38" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v83" value="Human approval gate" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C1-v80">
+          <mxGeometry x="70" y="35" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v84" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="C1-v80">
+          <mxGeometry x="16" y="58.0" width="38" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v85" value="Automated blocking gate" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C1-v80">
+          <mxGeometry x="70" y="61" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v86" value="human" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;spacing=0;fontFamily=Helvetica;" vertex="1" parent="C1-v80">
+          <mxGeometry x="14" y="87.0" width="46" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v87" value="Human checkpoint in the stage" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C1-v80">
+          <mxGeometry x="70" y="87" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v88" value="" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="C1-v80">
+          <mxGeometry x="22" y="109.0" width="26" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v89" value="Evidence produced" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C1-v80">
+          <mxGeometry x="70" y="113" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-f90" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="C1-v80">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="12" y="147.0" as="sourcePoint"/>
+            <mxPoint x="58" y="147.0" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1-v91" value="Feedback loop" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C1-v80">
+          <mxGeometry x="70" y="139" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v92" value="&lt;b&gt;Where the two tracks differ&lt;/b&gt;&lt;br&gt;&lt;br&gt;&amp;bull; &lt;b&gt;Shared-platform dependencies.&lt;/b&gt; T1 defines the contracts, policy engine and toolchain; T3 pins a T1 commit and must pass T1 conformance tests.&lt;br&gt;&amp;bull; &lt;b&gt;Risk classification.&lt;/b&gt; T1 agents span R0 to R3 (the architect and policy code are R3); most T3 gates and skills are R0 to R1, but any T3 hook is R3.&lt;br&gt;&amp;bull; &lt;b&gt;Approval.&lt;/b&gt; T1 releases need platform lead plus security, and the governance board for R3; T3 needs the domain owner, plus platform review for R2 and above.&lt;br&gt;&amp;bull; &lt;b&gt;Release coordination.&lt;/b&gt; Each T1 release runs a compatibility matrix against registered T2 packs and sample T3 gates and follows rollout rings; T3 changes ship repository by repository.&lt;br&gt;&lt;br&gt;Gates: G0 qualification, G1 design, G2 contract conformance, G3 evaluation thresholds, G4 security, G5 release authorisation, G6 promotion, G7 retirement." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="400" y="800" width="1860" height="164" as="geometry"/>
+        </mxCell>
+        <mxCell id="C1-v93" value="&lt;font color=&quot;#616161&quot;&gt;Builder Factory architecture review · Diagram C, page 1 of 2 · Source: raj-champaneriya-ibm/builder-factory @ 21632f3 (2026-12-06) · Companion text: 06-devsecops-blueprint.md §2 to §5&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1026" width="2220" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="C2 · Environment promotion" id="C2">
+    <mxGraphModel dx="1800" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="820" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="C2-v1" value="C2 · Environment promotion, rollback and kill switch" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=20;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="22" width="1340" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v2" value="A release moves from a developer checkout to the staging catalog (canary, then pilot ring) and the production catalog. Every move needs evidence; every move can be undone by re-pinning." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=12;fontColor=#424242;" vertex="1" parent="1">
+          <mxGeometry x="40" y="58" width="1340" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v3" value="PROPOSED FRAMEWORK" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="26" width="340" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v4" value="&lt;b&gt;Development → staging&lt;/b&gt;&lt;br&gt;&lt;br&gt;&amp;bull; G2, G3 and G4 passed on the release candidate&lt;br&gt;&amp;bull; SBOM and attestation produced&lt;br&gt;&amp;bull; changelog with migration notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="230" y="130" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v5" value="&lt;b&gt;Canary → pilot&lt;/b&gt;&lt;br&gt;&lt;br&gt;&amp;bull; canary healthy for three days&lt;br&gt;&amp;bull; no hook errors&lt;br&gt;&amp;bull; doctor clean in platform repositories" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="590" y="130" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v6" value="&lt;b&gt;Pilot → production&lt;/b&gt;&lt;br&gt;&lt;br&gt;&amp;bull; rings healthy for one week combined&lt;br&gt;&amp;bull; no SEV1 or SEV2 incident&lt;br&gt;&amp;bull; verify pass and escalation rates within 10 % of the previous release&lt;br&gt;&amp;bull; G5 approvals recorded; operations approves general availability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="950" y="130" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v7" value="&lt;b&gt;Development&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Developer machine]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;plugin from a local checkout in an isolated COPILOT_HOME; full local toolchain&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340" width="300" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v8" value="Staging catalog &amp;middot; catalog-staging" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=11;fontStyle=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;container=1;collapsible=0;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="300" width="650" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v9" value="&lt;b&gt;Canary ring&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Platform repositories]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;release candidate pinned by commit&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="C2-v8">
+          <mxGeometry x="20" y="40" width="280" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v10" value="&lt;b&gt;Pilot ring&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Two or three product teams]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;same pin; KPIs compared with the previous release&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;" vertex="1" parent="C2-v8">
+          <mxGeometry x="350" y="40" width="280" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v11" value="&lt;b&gt;Production catalog&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[catalog-production · all consuming repositories]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;general availability; pinned release; doctor READY&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="340" width="300" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v12" value="&lt;b&gt;Kill switch&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[Organisation Copilot settings]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;disable the plugin centrally within minutes&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=12;verticalAlign=middle;align=center;spacing=6;fontFamily=Helvetica;fillColor=#F5F5F5;strokeColor=#616161;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="340" width="260" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-e13" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v7" target="C2-v9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-e14" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v9" target="C2-v10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-e15" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v10" target="C2-v11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v16" value="G2–G4" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="355" y="393" width="60" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v17" value="G6" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="712" y="393" width="46" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v18" value="G5 + G6" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="1042" y="393" width="86" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-e19" value="disables" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v12" target="C2-v11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-e20" value="rollback: re-pin the previous release commit" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v11" target="C2-v10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="575"/>
+              <mxPoint x="900" y="575"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C2-e21" value="rollback" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;fontFamily=Helvetica;dashed=1;dashPattern=6 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="C2-v10" target="C2-v9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="545"/>
+              <mxPoint x="570" y="545"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C2-v22" value="&lt;b&gt;Evidence and approvals&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#424242&quot;&gt;[CI artefacts and release record]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot; color=&quot;#212121&quot;&gt;every gate writes its results and approvers; promotion is refused when evidence is missing&lt;/font&gt;" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=11;verticalAlign=middle;align=center;spacingTop=30;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="630" width="650" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v23" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9E9E9E;strokeWidth=1;fontColor=#212121;fontSize=10;align=left;verticalAlign=top;spacing=8;fontFamily=Helvetica;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="630" width="330" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v24" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;" vertex="1" parent="C2-v23">
+          <mxGeometry x="10" y="8" width="310" height="16" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v25" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;fillColor=#000000;fontColor=#FFFFFF;" vertex="1" parent="C2-v23">
+          <mxGeometry x="16" y="32.0" width="38" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v26" value="Automated gate" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C2-v23">
+          <mxGeometry x="70" y="35" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v27" value="G" style="shape=hexagon;perimeter=hexagonPerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontSize=10;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="C2-v23">
+          <mxGeometry x="16" y="58.0" width="38" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v28" value="Human approval" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C2-v23">
+          <mxGeometry x="70" y="61" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-f29" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;" edge="1" parent="C2-v23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="12" y="95.0" as="sourcePoint"/>
+            <mxPoint x="58" y="95.0" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C2-v30" value="Promotion" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C2-v23">
+          <mxGeometry x="70" y="87" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-f31" value="" style="endArrow=block;endFill=1;endSize=6;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;fontSize=10;fontColor=#212121;labelBackgroundColor=#FFFFFF;edgeStyle=none;fontFamily=Helvetica;dashed=1;dashPattern=6 4;" edge="1" parent="C2-v23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="12" y="121.0" as="sourcePoint"/>
+            <mxPoint x="58" y="121.0" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C2-v32" value="Rollback or kill switch" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;verticalAlign=middle;" vertex="1" parent="C2-v23">
+          <mxGeometry x="70" y="113" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="C2-v33" value="&lt;font color=&quot;#616161&quot;&gt;Builder Factory architecture review · Diagram C, page 2 of 2 · Source: raj-champaneriya-ibm/builder-factory @ 21632f3 (2026-12-06) · Companion text: 06-devsecops-blueprint.md §5&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#212121;fontSize=11;spacing=0;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="786" width="1720" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
