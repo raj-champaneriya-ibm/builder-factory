@@ -10,6 +10,7 @@ const overlay = path.join(root, "examples/rajc-article-factory");
 const checker = path.join(overlay, ".github/factory/hooks/check-article.mjs");
 const guard = path.join(root, "scripts/guard-scope.mjs");
 const article = path.join(overlay, "content/blog/2026/12/stateless-agents-beat-long-sessions/index.md");
+const learningsDraft = path.join(overlay, "content/blog/2026/12/package-agent-workflows-keep-judgment-local/index.md");
 
 function runChecker(filePath) {
   return spawnSync(process.execPath, [checker, filePath], { cwd: overlay, encoding: "utf8" });
@@ -50,6 +51,22 @@ test("matured Hugo post passes all article rules", () => {
   const result = runChecker(article);
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stderr, "");
+});
+
+test("draft learnings post with TK placeholders passes until draft is set to false", (t) => {
+  const draftResult = runChecker(learningsDraft);
+  assert.equal(draftResult.status, 0, draftResult.stderr);
+  assert.equal(draftResult.stderr, "");
+
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "rajc-publish-guard-"));
+  t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
+  const prematurePublish = path.join(directory, "index.md");
+  const source = fs.readFileSync(learningsDraft, "utf8");
+  fs.writeFileSync(prematurePublish, source.replace(/^draft:\s*true$/m, "draft: false"));
+
+  const publishResult = runChecker(prematurePublish);
+  assert.notEqual(publishResult.status, 0);
+  assert.match(publishResult.stderr, /unresolved \[TK: marker:/);
 });
 
 test("scope guard validates a newly created Hugo post from stringified args", (t) => {
