@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "node \"${PLUGIN_ROOT}/scripts/guard-scope.mjs\"",
+        "timeout": 10
+      }
+    ]
+  }
+}

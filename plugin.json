@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "builder-factory",
+  "version": "1.0.0",
+  "description": "Four-agent plan, scout, build, and review workflow for GitHub Copilot",
+  "license": "MIT"
+}

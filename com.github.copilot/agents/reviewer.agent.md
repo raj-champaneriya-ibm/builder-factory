@@ -1,7 +1,7 @@
 ---
 name: reviewer
-description: Reviews a finished change against the plan's acceptance scenarios on Gemini 4 Neon, a different model family from the builder. Reports findings and never edits.
-model: ['gemini-4-neon', 'Gemini 4 Neon (copilot)']
+description: Reviews a finished change against the plan's acceptance scenarios. Reports findings and never edits.
+model: ['gemini-4-neon', 'gpt-6.1-sol', 'claude-sonnet-5']
 reasoning-effort: medium
 tools: ['read', 'search', 'execute']
 include-custom-instructions: true

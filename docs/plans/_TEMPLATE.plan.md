@@ -1,7 +1,9 @@
 # Plan: <feature name>
 
+Factory-Contract: v1
 Status: draft | approved | in progress | done
-Models: architect Claude Opus 5.5 · scout GPT-6.1 Sol · builder MAI Code 2 · reviewer Gemini 4 Neon
+Gates: reviewer
+Models: architect <configured model> · scout <configured model> · builder <configured model> · reviewer <configured model>
 Created: <yyyy-mm-dd>
 Full suite: `<command from .github/copilot-instructions.md>`
 
@@ -41,6 +43,7 @@ Feature: <name>
 - Files: `<path>`, `<test path>`
 - Depends on: none
 - Parallel: no
+- Skills: <comma-separated skill names, or omit when none>
 - Steps:
   1. <step>
   2. <step>
@@ -53,6 +56,7 @@ Feature: <name>
 - Files:
 - Depends on: T1
 - Parallel: no
+- Skills: <comma-separated skill names, or omit when none>
 - Steps:
 - Verify:
 - Done when:

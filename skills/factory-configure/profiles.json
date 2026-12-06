@@ -1,0 +1,92 @@
+{
+  "balanced": {
+    "architect": {
+      "model": ["claude-opus-5.5", "gpt-6.2-astra", "gemini-4-carbon"],
+      "reasoning-effort": "high"
+    },
+    "scout": {
+      "model": ["gpt-6.1-sol", "claude-sonnet-5", "gemini-4-neon"],
+      "reasoning-effort": "low"
+    },
+    "builder": {
+      "model": ["mai-code-2", "gpt-6.1-terra", "claude-haiku-5.5"],
+      "reasoning-effort": "high"
+    },
+    "reviewer": {
+      "model": ["gemini-4-neon", "gpt-6.1-sol", "claude-sonnet-5"],
+      "reasoning-effort": "medium"
+    }
+  },
+  "budget": {
+    "architect": {
+      "model": ["gemini-4-carbon"],
+      "reasoning-effort": "high"
+    },
+    "scout": {
+      "model": ["gemini-4-neon"],
+      "reasoning-effort": "low"
+    },
+    "builder": {
+      "model": ["claude-haiku-5.5"],
+      "reasoning-effort": "high"
+    },
+    "reviewer": {
+      "model": ["gemini-4-neon"],
+      "reasoning-effort": "medium"
+    }
+  },
+  "openai-only": {
+    "architect": {
+      "model": ["gpt-6.2-astra"],
+      "reasoning-effort": "high"
+    },
+    "scout": {
+      "model": ["gpt-6.1-sol"],
+      "reasoning-effort": "low"
+    },
+    "builder": {
+      "model": ["gpt-6.1-terra"],
+      "reasoning-effort": "high"
+    },
+    "reviewer": {
+      "model": ["gpt-6.1-sol"],
+      "reasoning-effort": "medium"
+    }
+  },
+  "anthropic-only": {
+    "architect": {
+      "model": ["claude-opus-5.5"],
+      "reasoning-effort": "high"
+    },
+    "scout": {
+      "model": ["claude-sonnet-5"],
+      "reasoning-effort": "low"
+    },
+    "builder": {
+      "model": ["claude-haiku-5.5"],
+      "reasoning-effort": "high"
+    },
+    "reviewer": {
+      "model": ["claude-sonnet-5"],
+      "reasoning-effort": "medium"
+    }
+  },
+  "high-assurance": {
+    "architect": {
+      "model": ["claude-opus-5.5", "gpt-6.2-astra"],
+      "reasoning-effort": "high"
+    },
+    "scout": {
+      "model": ["gpt-6.1-sol", "claude-sonnet-5"],
+      "reasoning-effort": "low"
+    },
+    "builder": {
+      "model": ["mai-code-2", "gpt-6.1-terra"],
+      "reasoning-effort": "high"
+    },
+    "reviewer": {
+      "model": ["gemini-4-neon", "claude-sonnet-5"],
+      "reasoning-effort": "medium"
+    }
+  }
+}

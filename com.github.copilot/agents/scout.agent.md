@@ -1,8 +1,7 @@
 ---
 name: scout
-description: Read-only codebase explorer on GPT-6.1 Sol. Answers precise questions about where and how something is implemented, with file:line references, so the architect never reads raw code.
-model: ['gpt-6.1-sol', 'GPT-6.1 Sol (copilot)']
-model-policy: required
+description: Read-only codebase explorer. Answers precise questions about where and how something is implemented, with file:line references, so the architect never reads raw code.
+model: ['gpt-6.1-sol', 'claude-sonnet-5', 'gemini-4-neon']
 reasoning-effort: low
 tools: ['read', 'search']
 user-invocable: false

@@ -3,7 +3,7 @@ description: "Ownership and formatting rules for plan files in docs/plans/"
 applyTo: "docs/plans/**"
 ---
 
-Plan files are the contract between the architect (large model) and the builder (MAI Code 2).
+Plan files are the contract between the architect and the builder.
 
 - Keep the section order of `_TEMPLATE.plan.md`.
 - In orchestrated mode the architect is the only writer: builders run with `report only` and never edit the plan.

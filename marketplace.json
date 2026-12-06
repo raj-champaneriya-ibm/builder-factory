@@ -1,0 +1,13 @@
+{
+  "name": "builder-factory-marketplace",
+  "owner": {
+    "name": "Raj Champaneriya"
+  },
+  "plugins": [
+    {
+      "name": "builder-factory",
+      "source": "./",
+      "version": "1.0.0"
+    }
+  ]
+}

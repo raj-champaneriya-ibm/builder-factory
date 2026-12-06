@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "builder-factory-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "raj-champaneriya-ibm/builder-factory"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "builder-factory@builder-factory-marketplace": true
+  }
+}

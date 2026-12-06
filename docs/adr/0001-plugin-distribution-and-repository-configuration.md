@@ -1,6 +1,6 @@
 ---
 title: "Architecture decision record 0001 for Builder Factory plugin distribution"
-description: "Distribute the Builder Factory agents, rules, skills, and hooks as an Agent Plugins 1.0 package while keeping project instructions, plan templates, and custom gates in each consuming repository."
+description: "Distribute Builder Factory agents, rules, skills, and hooks as an Agent Plugins 1.0 package while keeping repository configuration and extensions in the consuming repository."
 author: "Raj Champaneriya"
 ms.date: 2026-12-06
 ms.topic: reference
@@ -13,83 +13,85 @@ keywords:
 
 ## Status
 
-Accepted on 2026-12-06.
+Accepted on 2026-12-06 and validated by the `rajc.work` extension case.
 
 ## Context
 
-Builder Factory contains four custom agent files in `.github/agents/`, one project map in `.github/copilot-instructions.md`, one scoped rule file in `.github/instructions/plans.instructions.md`, and one plan template in `docs/plans/_TEMPLATE.plan.md`. Developers install Builder Factory by copying those seven files into each consuming repository.
+Builder Factory contains four custom agents, a project map, a scoped plan rule, a plan template, initialization and configuration skills, and a pre-edit scope hook. Copying `.github/agents/` and related files into every repository creates fork drift, duplicates provider configuration, and forces teams to merge workflow updates manually.
 
-Manual file copying fails in four ways when other teams adopt Builder Factory:
-
-1. Teams that replace a disabled model identifier must edit `.github/agents/*.agent.md` in their consuming repository. Future upstream changes to Builder Factory require manual merge resolution in every consuming repository.
-2. Model names appear in YAML frontmatter and again in Markdown instructions inside `builder.agent.md`, `plans.instructions.md`, and `_TEMPLATE.plan.md`. Changing one role's model requires coordinated edits across four files.
-3. Both `scout.agent.md` and `builder.agent.md` set `model-policy: required` on a single provider. If an enterprise administrator disables Microsoft or OpenAI models in organization policy, both agents fail to start.
-4. Teams that add custom review checks, domain writing or coding skills, or shell verification scripts must modify `architect.agent.md` and `builder.agent.md`.
-
-Builder Factory targets individual developers on public GitHub repositories and engineering teams inside private GitHub enterprise organizations. Both Visual Studio Code and GitHub Copilot CLI install and update packages that conform to the Agent Plugins 1.0 specification.
+The package must load in Visual Studio Code and GitHub Copilot CLI, tolerate blocked model providers through ordered fallbacks, and let teams add review gates, domain skills, instructions, and verification hooks without editing packaged plugin files.
 
 ## Decision
 
-We will distribute Builder Factory as an Agent Plugins 1.0 package at the repository root with a `marketplace.json` catalog, while keeping project-specific configuration and custom extensions inside each consuming repository.
+Distribute Builder Factory as an Agent Plugins 1.0 package at the repository root with `plugin.json` and `marketplace.json`. Keep project-specific configuration and custom extensions in each consuming repository.
 
 ### File boundary
 
-Developers install shared workflow files into the plugin cache and commit project files to each consuming repository:
-
-| Location                                          | Owner                | Purpose                                                                                      |
-|---------------------------------------------------|----------------------|----------------------------------------------------------------------------------------------|
-| `plugin.json`                                     | Builder Factory      | Declares the Agent Plugins 1.0 schema, package name, and semantic version.                   |
-| `marketplace.json`                                | Builder Factory      | Registers the repository as a plugin catalog for public or mirrored private GitHub installs. |
-| `com.github.copilot/agents/*.agent.md`            | Builder Factory      | Defines the `architect`, `scout`, `builder`, and `reviewer` roles with model-neutral text.   |
-| `com.github.copilot/rules/plans.instructions.md`  | Builder Factory      | Enforces write ownership on `docs/plans/**` in Visual Studio Code and GitHub Copilot CLI.    |
-| `com.github.copilot/hooks/hooks.json`             | Builder Factory      | Runs `scripts/guard-scope.mjs` before file edits and chains repository hook scripts.         |
-| `skills/factory-init/SKILL.md`                    | Builder Factory      | Generates `.github/copilot-instructions.md` and `docs/plans/_TEMPLATE.plan.md` on setup.     |
-| `skills/factory-configure/SKILL.md`               | Builder Factory      | Configures single-provider or budget model profiles and registers custom gate agents.        |
-| `skills/factory-doctor/SKILL.md`                  | Builder Factory      | Checks line limits, test commands, model availability, and plan contract headers.            |
-| `.github/copilot-instructions.md`                 | Consuming repository | Stores the repository layout and test commands in under 60 lines.                            |
-| `docs/plans/_TEMPLATE.plan.md`                    | Consuming repository | Stores the plan template with `Factory-Contract: v1` and the repository `Gates:` list.       |
-| `.github/copilot/settings.json`                   | Consuming repository | Pins the marketplace repository and enables `builder-factory` for contributors.              |
-| `.github/instructions/*.instructions.md`          | Consuming repository | Adds project rules and extra escalation conditions without editing plugin agents.            |
-| `.github/agents/*.agent.md`                       | Consuming repository | Defines custom gate agents that return `Verdict: SHIP` or `Verdict: FIX FIRST`.              |
-| `.github/skills/*/SKILL.md`                       | Consuming repository | Defines domain skills that `builder` loads only when a task names them.                      |
-| `.github/factory/hooks/*`                         | Consuming repository | Supplies executable verification scripts invoked by `scripts/guard-scope.mjs`.               |
+| Location | Owner | Purpose |
+| --- | --- | --- |
+| `plugin.json` | Builder Factory | Declares schema, package name, version, description, and license. |
+| `marketplace.json` | Builder Factory | Publishes the stable `builder-factory-marketplace` catalog. |
+| `com.github.copilot/agents/*.agent.md` | Builder Factory | Defines the four roles with ordered model fallbacks. |
+| `com.github.copilot/rules/plans.instructions.md` | Builder Factory | Enforces plan ownership in Visual Studio Code. |
+| `com.github.copilot/hooks/hooks.json` | Builder Factory | Runs the packaged scope guard and chains repository hooks. |
+| `skills/factory-init/` | Builder Factory | Initializes repository instructions, plan rule, and versioned template. |
+| `skills/factory-configure/` | Builder Factory | Applies profiles and registers custom gates. |
+| `skills/factory-doctor/` | Builder Factory | Audits the versioned repository contract. |
+| `scripts/guard-scope.mjs` | Builder Factory | Enforces edit boundaries and runs local checks. |
+| `.github/copilot-instructions.md` | Consuming repository | Maps layout and commands in under 60 lines. |
+| `.github/instructions/plans.instructions.md` | Consuming repository | Exposes the copied plan rule to Copilot CLI. |
+| `.github/copilot/settings.json` | Consuming repository | Enables the selected marketplace and plugin without overwriting owner policy. |
+| `docs/plans/_TEMPLATE.plan.md` | Consuming repository | Declares `Factory-Contract: v1`, default gates, and task skills. |
+| `.github/agents/*.agent.md` | Consuming repository | Defines intentional overrides or custom gates. |
+| `.github/skills/*/SKILL.md` | Consuming repository | Defines domain instructions requested by `Skills:`. |
+| `.github/factory/hooks/*` | Consuming repository | Supplies executable verification checks. |
 
 ### Extension mechanisms
 
-Teams customize Builder Factory by adding files in the consuming repository across four extension points:
+1. Packaged agents use ordered multi-provider `model` arrays and portable reasoning effort. Default agents do not set `model-policy: required`, and their prompt bodies do not name a model. `/factory-configure` offers `balanced`, `budget`, `openai-only`, `anthropic-only`, and `high-assurance` profiles. It uses persistent subagent preferences when available or stamped repository overrides when not.
+2. Plan templates declare `Factory-Contract: v1` and `Gates: reviewer`. Missing `Gates:` remains backwards compatible with the `reviewer` default. Custom gate agents accept a plan path and end under 250 words with `Verdict: SHIP` or `Verdict: FIX FIRST`; the architect runs them in declared order after task execution.
+3. A task may name comma-separated skills in `Skills:`. The builder loads matching `.github/skills/<name>/SKILL.md` files only for that task. Domain instructions stay out of the short project map.
+4. The packaged pre-edit hook invokes `scripts/guard-scope.mjs`. It rejects out-of-scope edits and runs executable scripts from `.github/factory/hooks/` for allowed edits. Managed-hook policies still apply independently.
 
-1. Plugin agent frontmatter defines ordered multi-provider `model` arrays instead of single-provider locks. Default plugin agents omit `model-policy: required` and keep model names out of prompt text. Each agent sets `reasoning-effort` to `low`, `medium`, or `high`. Visual Studio Code and GitHub Copilot CLI then select the next enabled provider when organization policy blocks the primary model. Teams that need single-provider pinning run `/factory-configure` to set subagent preferences or write stamped agent overrides in `.github/agents/`.
-2. Teams keep `Factory-Contract: v1` and `Gates: reviewer` in the plan template header. Teams add custom gate agents to `.github/agents/` and list them in `Gates:` in execution order. Each gate agent accepts a plan path, inspects the working tree, reports up to eight findings, and ends with `Verdict: SHIP` or `Verdict: FIX FIRST` in under 250 words. The `architect` agent runs every agent in `Gates:` after all tasks pass and converts `FIX FIRST` findings into new plan tasks.
-3. Plan task blocks accept an optional `Skills:` field. When a task names a skill, the `builder` agent reads that skill from `.github/skills/` for that task run. Domain instructions stay out of the 60-line `.github/copilot-instructions.md` file.
-4. Copilot runs `scripts/guard-scope.mjs` with Node standard library modules before file edits. That script rejects `architect` edits outside `docs/plans/**` and rejects `builder` edits outside task-listed files during parallel batches. When `.github/factory/hooks/` exists, the script executes each hook file in that directory. If an enterprise policy sets `allowManagedHooksOnly: true` and blocks unmanaged plugin hooks, the prompt rules in `architect.agent.md` and `builder.agent.md` still apply.
+### Empirical Spike 0 findings
+
+Spike 0 established the following behavior:
+
+* `copilot plugin install ./` succeeds for a local checkout; `copilot plugin install .` is rejected.
+* Bare `architect`, `scout`, `builder`, and `reviewer` subagent names resolve from the installed plugin. Qualified names also resolve.
+* Keeping the same roles under `.github/agents/` creates duplicate agent entries, so the repository dogfooding layout must contain no duplicate `.github/agents/*.agent.md` files.
+* Copilot CLI did not discover `com.github.copilot/rules/plans.instructions.md` from the installed plugin. `/factory-init` therefore copies the identical rule to `.github/instructions/plans.instructions.md` for CLI parity while retaining the packaged rule for Visual Studio Code.
+* Isolated plugin installation and the package layout tests pass with no npm dependency.
 
 ## Alternatives considered
 
 ### Keep manual file copy
 
-Developers continue copying `.github/` and `docs/plans/` into each consuming repository. We rejected this option because any model swap or custom review step modifies the copied `.agent.md` files and stops `copilot plugin update` from delivering protocol fixes.
+Rejected because upstream fixes require manual merges across every repository and copied agent files drift from model and protocol defaults.
 
-### Ship a read-only plugin with zero files in the consuming repository
+### Put every file in the plugin cache
 
-All agents, rules, and plan templates stay inside the plugin cache, and teams commit nothing to `.github/` or `docs/plans/_TEMPLATE.plan.md` in the consuming repository. We rejected this option because `scout` and `builder` lose the 60-line project map in `.github/copilot-instructions.md` and spend tokens rediscovering test commands in every session. Teams also lose a Git-tracked file for declaring repository-specific `Gates:`.
+Rejected because consuming repositories need a Git-tracked project map, plan template, gate list, domain skills, and local checks. The plugin cache is an update target, not repository configuration.
 
-### Ship a Node generator command that writes agent files into every repository
+### Generate agent files into every repository
 
-Developers run a Node command that renders `.github/agents/*.agent.md` from a local JSON file into the consuming repository. We rejected this option because that command commits four generated agent files into every consuming repository, requires Node package execution for updates instead of native plugin commands, and invites developers to edit generated prompt files by hand.
+Rejected because it recreates duplication and invites hand edits. Repository overrides are reserved for explicit configuration profiles or custom gates.
 
 ## Consequences
 
-* Individual developers install the package with `copilot plugin install raj-champaneriya-ibm/builder-factory` or the Visual Studio Code plugin installer, then run `/factory-init` once per consuming repository.
-* Enterprise security teams mirror `builder-factory` into a private GitHub organization repository and pin a 40-character commit hash in `.github/copilot/settings.json` under `extraKnownMarketplaces` and `enabledPlugins`.
-* Moving `.github/agents/` to `com.github.copilot/agents/` prevents duplicate agent entries when contributors open the `builder-factory` repository itself.
-* Spike 0 will test how a plugin-loaded `architect` agent resolves `scout`, `builder`, and `reviewer` subagent names in Visual Studio Code and GitHub Copilot CLI. Spike 0 will also test name resolution when a consuming repository overrides one agent in `.github/agents/`.
-* In-flight plans written under `Factory-Contract: v1` remain readable when future plugin versions add optional plan fields.
+* Developers install a checkout with `copilot plugin install ./`, or use the public GitHub or Visual Studio Code plugin installer, then run `/factory-init` and `/factory-doctor` once.
+* The stable public marketplace is `builder-factory-marketplace`; plugin references use `builder-factory@builder-factory-marketplace`.
+* Enterprise teams can mirror the repository and catalog privately. Their `marketplace.json` pins the plugin source to a full 40-character commit hash, and their organization enables the pinned plugin through reviewed settings. They commit no secrets.
+* This repository `.github/copilot/settings.json` demonstrates local dogfooding. Contributors can still use isolated `COPILOT_HOME` directories for cache-sensitive validation.
+* `Factory-Contract: v1` remains readable when optional plan fields are added later.
 
 ## Validation case
 
-We will test this architecture on an editorial workflow in `examples/rajc-article-factory/` that matures a raw article brief into a Hugo post for `rajc.work` without modifying any file inside `com.github.copilot/` or `skills/`. That workflow exercises every extension point on a non-code task:
+`examples/rajc-article-factory/` matures a brief into a Hugo post for `rajc.work` without modifying any file under `com.github.copilot/` or `skills/`.
 
-1. Authors define the Hugo content path, the single-article verification command, and the `style/voice.md` path in `.github/copilot-instructions.md` in under 60 lines.
-2. Authors package the `rajc.work` voice rules, the Clarity interview and drafting steps, and the 28 Unslop editing rules in `.github/skills/unslop-voice/SKILL.md` so `builder` loads them on drafting tasks through `Skills: unslop-voice`.
-3. The `editorial-gate` agent in `.github/agents/editorial-gate.agent.md` implements the gate contract and checks executive opening paragraphs, cost or risk framing, unresolved `[TK:` to-come placeholder tags, and Unslop compliance through `Gates: editorial-gate, reviewer`.
-4. Copilot runs `.github/factory/hooks/check-article.mjs` to reject Hugo Markdown drafts that contain em dashes, en dashes, banned AI vocabulary, bold-colon list prefixes, incomplete frontmatter fields, or `[TK:` tags when `draft` is set to `false`.
+1. `.github/copilot-instructions.md` maps Hugo posts, voice rules, plans, and a single-post command in under 60 lines.
+2. `.github/skills/unslop-voice/SKILL.md` supplies CTO-level openings, cost/risk/time framing, `[TK: ...]` evidence placeholders, the Clarity flow, and all 28 Unslop rules.
+3. `.github/agents/editorial-gate.agent.md` implements the custom verdict contract and is selected through `Gates: editorial-gate, reviewer`.
+4. `.github/factory/hooks/check-article.mjs` checks Hugo frontmatter and rejects em dashes, en dashes, banned words, bold-colon prefixes, abstract metaphor nouns, and unresolved `[TK:` markers on published posts.
+
+The positive article check, negative draft checks, hook chaining, and plugin-isolation assertions are covered by `tests/rajc-article-overlay.test.mjs`.
