@@ -73,36 +73,7 @@ For parallel tasks, every task must list non-overlapping files and avoid shared-
 
 `examples/rajc-article-factory/` proves the four extension points without changing any file in `com.github.copilot/` or `skills/`. It adds the `editorial-gate` agent, the `unslop-voice` skill, repository writing instructions, and `.github/factory/hooks/check-article.mjs` to turn a brief into the finished Hugo post for `rajc.work`.
 
-The example enforces the following 28 Unslop rules:
-
-1. Never use an em dash.
-2. Never use an en dash.
-3. Do not use `additionally`.
-4. Do not use `crucial`.
-5. Do not use `delve`.
-6. Do not use `enhance`.
-7. Do not use `foster`.
-8. Do not use `landscape`.
-9. Do not use `pivotal`.
-10. Do not use `showcase`.
-11. Do not use `testament`.
-12. Do not use `underscore`.
-13. Do not use `vibrant`.
-14. Do not prefix a list item with bold text followed by a colon.
-15. Do not call an abstraction a `substrate`.
-16. Do not call an abstraction a `wedge`.
-17. Do not call an abstraction a `vector`.
-18. Do not call an abstraction a `nexus`.
-19. Do not call an abstraction a `primitive`.
-20. Do not call an abstraction a `harness`.
-21. Do not call an abstraction a `surface` when you mean an interface or effect.
-22. Do not call an abstraction `scaffolding`.
-23. Do not call an abstraction a `paradigm`.
-24. Do not call an abstraction a `ratchet`.
-25. Do not call an abstraction a `north star`.
-26. Do not call an abstraction a `flywheel`.
-27. Resolve every `[TK:` marker before `draft: false`.
-28. Prefer a named actor, observable action, and measured consequence over a decorative abstraction.
+The example enforces the following 28 Unslop rules.
 
 ## License
 
