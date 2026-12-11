@@ -22,4 +22,4 @@
 
 ## Known pitfalls
 - A completed article may not retain unresolved `[TK:` markers.
-- Local hooks only run through the packaged scope guard when this script remains executable.
+- `.github/factory/hooks.json` lists `check-article.mjs` as a local hook. The scope guard runs it through Node without requiring executable permissions.

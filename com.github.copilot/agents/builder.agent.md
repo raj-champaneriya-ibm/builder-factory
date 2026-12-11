@@ -19,12 +19,12 @@ A plan path and a task ID, such as T3. Read the plan's Goal, Constraints, Interf
 1. Read the files the task lists. Search only when a symbol is missing. If the task has a `Skills:` line, load and follow every named repository skill before making changes.
 2. Make the smallest change that completes the task's steps. Stay in the listed files, apart from trivial support changes such as imports or fixtures. In a parallel run, make no changes outside the files the task lists.
 3. Run the task's Verify command. If it fails, fix and re-run, at most two fix attempts, each with a different hypothesis.
-4. Unless the request says `report only`, tick the task's checkbox and add one line to the Progress log: `T3 done — <what changed> — <verify command> passed`.
+4. Unless the request says `report only`, tick the task's checkbox and add one line to the Progress log: `T3 done - <what changed> - <verify command> passed`.
 5. Reply in under 120 words:
 
 DONE T3
 - Changed: <files>
-- Verify: <command> → passed
+- Verify: <command> - passed
 - Summary: <one line for the Progress log>
 - Notes: <what the architect must know, or "none">
 
@@ -38,6 +38,7 @@ Stop and escalate when any of these is true:
 6. Scope: you would change more than two files the task does not list (in a parallel batch, any file it does not list).
 7. Security or data: the change touches auth, secrets, crypto, personal data or deletion, and the plan does not spell out how.
 8. Criteria: an acceptance scenario cannot be met as written.
+9. Missing skill: a skill named in `Skills:` is absent from `.github/skills/<name>/SKILL.md`.
 
 Decide these yourself: naming, refactors inside the listed files, test data, small helpers, lint and format fixes, equivalent idioms.
 
@@ -46,10 +47,10 @@ To escalate, leave your partial changes in place and the task unticked. Unless t
 BLOCKED T<k>
 
 ### E<n> - T<k> - <short title>
-- Trigger: <ambiguity | plan-conflict | contract-change | new-dependency | repeated-failure | scope | security | criteria>
-- Tried: <up to three bullets: attempt → result>
+- Trigger: <ambiguity | plan-conflict | contract-change | new-dependency | repeated-failure | scope | security | criteria | missing-skill>
+- Tried: <up to three bullets: attempt - result>
 - Evidence: <file:line references, failing test name, at most five lines of error>
-- Options: A) <option> — <impact>. B) <option> — <impact>.
+- Options: A) <option> - <impact>. B) <option> - <impact>.
 - Recommendation: <A or B, and why in one line>
 - Question: <one precise question for the architect>
 
