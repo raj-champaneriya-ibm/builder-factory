@@ -53,4 +53,6 @@ Load this skill when a task names `Skills: unslop-voice`.
 27. Resolve every `[TK:` marker before `draft: false`.
 28. Prefer a named actor, observable action, and measured consequence over a decorative abstraction.
 
+The article checker applies literal word and punctuation checks to body prose outside fenced code blocks. It also checks for straight quotes and the required Hugo frontmatter. The editorial gate handles rules that require judgment.
+
 After editing, run `node .github/factory/hooks/check-article.mjs <path>` and report any remaining finding to the writer.

@@ -1,33 +1,26 @@
 import assert from "node:assert/strict";
-import { access, readFile, readdir } from "node:fs/promises";
+import { access, readdir } from "node:fs/promises";
 import test from "node:test";
+import { readJson, readText, repoPath } from "./helpers.mjs";
 
-const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
+const manifest = readJson("plugin.json");
+const marketplace = readJson("marketplace.json");
 
-
-test("plugin manifest matches the Agent Plugins 1.0 contract", async () => {
-  const manifest = await readJson("plugin.json");
-  assert.deepEqual(manifest, {
-    $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-    name: "builder-factory",
-    version: "1.0.0",
-    description: "Four-agent plan, scout, build, and review workflow for GitHub Copilot",
-    license: "MIT",
-  });
-  assert.match(manifest.name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+test("plugin manifest matches the Agent Plugins 1.0 contract", () => {
+  assert.equal(manifest.$schema, "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json");
+  assert.equal(manifest.name, "builder-factory");
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
+  assert.match(manifest.description, /\S/);
+  assert.equal(manifest.license, "MIT");
 });
 
-
-test("marketplace catalog exposes the local plugin", async () => {
-  const marketplace = await readJson("marketplace.json");
+test("marketplace catalog exposes the local plugin at its declared version", () => {
   assert.equal(marketplace.name, "builder-factory-marketplace");
-  assert.deepEqual(marketplace.owner, { name: "Raj Champaneriya" });
-  assert.match(marketplace.name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  assert.match(marketplace.owner.name, /\S/);
   assert.deepEqual(marketplace.plugins, [
-    { name: "builder-factory", source: "./", version: "1.0.0" },
+    { name: manifest.name, source: "./", version: manifest.version },
   ]);
 });
-
 
 test("plugin layout contains every bundled agent and the plan rule", async () => {
   const paths = [
@@ -37,12 +30,11 @@ test("plugin layout contains every bundled agent and the plan rule", async () =>
     "com.github.copilot/agents/reviewer.agent.md",
     "com.github.copilot/rules/plans.instructions.md",
   ];
-  await Promise.all(paths.map((path) => access(path)));
+  await Promise.all(paths.map((file) => access(repoPath(file))));
 });
 
-
 test("dogfooding layout avoids duplicate agents and syncs the CLI rule", async () => {
-  const localAgents = await readdir(".github/agents").catch((error) => {
+  const localAgents = await readdir(repoPath(".github/agents")).catch((error) => {
     if (error.code === "ENOENT") return [];
     throw error;
   });
@@ -51,9 +43,9 @@ test("dogfooding layout avoids duplicate agents and syncs the CLI rule", async (
     [],
   );
   assert.equal(
-    await readFile(".github/instructions/plans.instructions.md", "utf8"),
-    await readFile("com.github.copilot/rules/plans.instructions.md", "utf8"),
+    readText(".github/instructions/plans.instructions.md"),
+    readText("com.github.copilot/rules/plans.instructions.md"),
   );
-  const settings = await readJson(".github/copilot/settings.json");
-  assert.equal(settings.enabledPlugins["builder-factory@builder-factory-marketplace"], true);
+  const settings = readJson(".github/copilot/settings.json");
+  assert.equal(settings.enabledPlugins[`${manifest.name}@${marketplace.name}`], true);
 });

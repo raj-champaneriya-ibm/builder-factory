@@ -1,19 +1,32 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import test from "node:test";
+import { PATH_KEYS } from "../scripts/lib/payload.mjs";
+import { repoPath, withTempDir } from "./helpers.mjs";
 
-const root = process.cwd();
-const overlay = path.join(root, "examples/rajc-article-factory");
-const checker = path.join(overlay, ".github/factory/hooks/check-article.mjs");
-const guard = path.join(root, "scripts/guard-scope.mjs");
+const overlay = repoPath("examples/rajc-article-factory");
+const checkerPath = ".github/factory/hooks/check-article.mjs";
+const checker = path.join(overlay, checkerPath);
+const guard = repoPath("scripts/guard-scope.mjs");
 const article = path.join(overlay, "content/blog/2026/12/stateless-agents-beat-long-sessions/index.md");
 const learningsDraft = path.join(overlay, "content/blog/2026/12/package-agent-workflows-keep-judgment-local/index.md");
 
 function runChecker(filePath) {
   return spawnSync(process.execPath, [checker, filePath], { cwd: overlay, encoding: "utf8" });
+}
+
+function hookWorkspace(t) {
+  const cwd = withTempDir(t, "article-hook-");
+  fs.cpSync(path.join(overlay, ".github/factory"), path.join(cwd, ".github/factory"), { recursive: true });
+  return cwd;
+}
+
+function runHook(cwd, tool_name, toolArgs) {
+  return spawnSync(process.execPath, [guard], {
+    cwd, input: JSON.stringify({ cwd, agent: "writer", tool_name, toolArgs }), encoding: "utf8",
+  });
 }
 
 function allFiles(directory, found = []) {
@@ -26,8 +39,7 @@ function allFiles(directory, found = []) {
 }
 
 test("sloppy draft fails with exact rule citations", (t) => {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "rajc-sloppy-"));
-  t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
+  const directory = withTempDir(t, "rajc-sloppy-");
   const draft = path.join(directory, "index.md");
   fs.writeFileSync(draft, `---
 title: "A title for the draft"
@@ -58,8 +70,7 @@ test("draft learnings post with TK placeholders passes until draft is set to fal
   assert.equal(draftResult.status, 0, draftResult.stderr);
   assert.equal(draftResult.stderr, "");
 
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "rajc-publish-guard-"));
-  t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
+  const directory = withTempDir(t, "rajc-publish-guard-");
   const prematurePublish = path.join(directory, "index.md");
   const source = fs.readFileSync(learningsDraft, "utf8");
   fs.writeFileSync(prematurePublish, source.replace(/^draft:\s*true$/m, "draft: false"));
@@ -70,8 +81,7 @@ test("draft learnings post with TK placeholders passes until draft is set to fal
 });
 
 test("scope guard validates a newly created Hugo post from stringified args", (t) => {
-  const draft = path.join(overlay, "content/blog/2026/12/hook-test/index.md");
-  t.after(() => fs.rmSync(path.dirname(draft), { recursive: true, force: true }));
+  const cwd = hookWorkspace(t);
   const proposed = `---
 title: "A title for the hook test"
 date: 2026-12-06
@@ -80,28 +90,19 @@ description: "A useful article description for a completed post."
 ---
 This crucial claim is not ready.
 `;
-  const payload = {
-    cwd: overlay,
-    hook_event_name: "preToolUse",
-    agent: "writer",
-    tool_name: "create",
-    toolArgs: JSON.stringify({ file_path: "content/blog/2026/12/hook-test/index.md", file_text: proposed }),
-  };
-  const result = spawnSync(process.execPath, [guard], {
-    cwd: overlay,
-    input: JSON.stringify(payload),
-    encoding: "utf8",
-  });
-  assert.equal(result.status, 0, result.stderr);
-  const decision = JSON.parse(result.stdout);
-  assert.equal(decision.hookSpecificOutput.permissionDecision, "deny");
-  assert.match(decision.hookSpecificOutput.permissionDecisionReason, /banned Unslop word "crucial"/);
+  for (const key of PATH_KEYS) {
+    const result = runHook(cwd, "create", JSON.stringify({ [key]: "content/blog/2026/12/hook-test/index.md", file_text: proposed }));
+    assert.equal(result.status, 0, result.stderr);
+    const decision = JSON.parse(result.stdout);
+    assert.equal(decision.permissionDecision, "deny", key);
+    assert.match(decision.permissionDecisionReason, /banned Unslop word "crucial"/, key);
+  }
 });
 
 test("scope guard previews an edit that fixes an existing invalid draft", (t) => {
-  const draft = path.join(overlay, "content/blog/2026/12/edit-hook-test/index.md");
+  const cwd = hookWorkspace(t);
+  const draft = path.join(cwd, "content/blog/2026/12/edit-hook-test/index.md");
   fs.mkdirSync(path.dirname(draft), { recursive: true });
-  t.after(() => fs.rmSync(path.dirname(draft), { recursive: true, force: true }));
   fs.writeFileSync(draft, `---
 title: "A title for the edit test"
 date: 2026-12-06
@@ -110,62 +111,62 @@ description: "A useful article description for a completed post."
 ---
 A crucial claim needs a concrete word.
 `);
-  const payload = {
-    cwd: overlay,
-    hook_event_name: "preToolUse",
-    agent: "writer",
-    tool_name: "edit",
-    toolArgs: JSON.stringify({
-      file_path: "content/blog/2026/12/edit-hook-test/index.md",
-      old_str: "A crucial claim",
-      new_str: "A disputed claim",
-    }),
-  };
-  const result = spawnSync(process.execPath, [guard], {
-    cwd: overlay,
-    input: JSON.stringify(payload),
-    encoding: "utf8",
+  const result = runHook(cwd, "edit", {
+    file_path: draft,
+    old_str: "A crucial claim",
+    new_str: "A disputed claim",
   });
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stdout.trim(), "");
   assert.match(fs.readFileSync(draft, "utf8"), /crucial/, "the preToolUse disk content remains unchanged");
 });
 
-test("scope guard preserves dollar amounts in edit previews", (t) => {
-  const draft = path.join(overlay, "content/blog/2026/12/dollar-hook-test/index.md");
+test("scope guard previews sequential edits without interpreting replacement tokens", (t) => {
+  const cwd = hookWorkspace(t);
+  const draft = path.join(cwd, "content/blog/2026/12/dollar-hook-test/index.md");
   fs.mkdirSync(path.dirname(draft), { recursive: true });
-  t.after(() => fs.rmSync(path.dirname(draft), { recursive: true, force: true }));
   fs.writeFileSync(draft, `---
 title: "A title for the dollar test"
 date: 2026-12-06
 draft: false
 description: "A useful article description for a completed post."
 ---
-The review costs $100.
+The crucial review costs $100.
 `);
-  const payload = {
-    cwd: overlay,
-    hook_event_name: "preToolUse",
-    agent: "writer",
-    tool_name: "edit",
-    toolArgs: JSON.stringify({
-      file_path: "content/blog/2026/12/dollar-hook-test/index.md",
-      old_str: "The review costs $100.",
-      new_str: "The review costs $250 per run.",
-    }),
-  };
-  const result = spawnSync(process.execPath, [guard], {
-    cwd: overlay,
-    input: JSON.stringify(payload),
-    encoding: "utf8",
-  });
+  const edits = [
+    { oldText: "crucial review costs $100", newText: "review costs $250" },
+    { oldText: "$250", newText: "$& per run" },
+  ];
+  const result = runHook(cwd, "edit", { file_path: draft, edits: [...edits, { oldText: "$& per run", newText: "$250 per run" }] });
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stdout.trim(), "");
+  const rejected = runHook(cwd, "edit", {
+    file_path: draft, edits: [...edits, { oldText: "$& per run", newText: "$250 per crucial run" }],
+  });
+  assert.match(JSON.parse(rejected.stdout).permissionDecisionReason, /:7: banned Unslop word "crucial"/);
+  assert.match(fs.readFileSync(draft, "utf8"), /costs \$100/);
+});
+
+test("fenced examples are ignored and prose after the closing fence keeps its line number", (t) => {
+  const draft = path.join(withTempDir(t, "article-fence-"), "index.md");
+  const source = fs.readFileSync(article, "utf8").split("\n---\n")[0];
+  const content = [source, "---", "````text", "crucial", "```", "crucial", "````", "~~~", "crucial", "~~~", "crucial"].join("\n");
+  fs.writeFileSync(draft, content);
+  const result = runChecker(draft);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, new RegExp(`:${content.split("\n").length}: banned Unslop word "crucial"`));
+  assert.equal(result.stderr.trim().split("\n").length, 1);
+});
+
+test("the standalone hook rejects malformed stdin with a diagnostic", () => {
+  const result = spawnSync(process.execPath, [checker], { cwd: overlay, input: "{", encoding: "utf8" });
+  assert.equal(result.status, 1);
+  assert.notEqual(result.stderr.trim(), "");
 });
 
 test("packaged plugin and root skills contain no rajc overlay terms", () => {
   const forbidden = /rajc|unslop|editorial-gate/i;
-  for (const directory of [path.join(root, "com.github.copilot"), path.join(root, "skills")]) {
+  for (const directory of [repoPath("com.github.copilot"), repoPath("skills")]) {
     for (const filePath of allFiles(directory)) {
       assert.doesNotMatch(fs.readFileSync(filePath, "utf8"), forbidden, filePath);
     }

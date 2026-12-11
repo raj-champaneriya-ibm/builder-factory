@@ -11,7 +11,7 @@ Full suite: `<command from .github/copilot-instructions.md>`
 <Two or three lines: the outcome and why it matters.>
 
 ## 2. Context map
-<Up to 15 lines from scout: `path` — role. Existing tests worth reusing.>
+<Up to 15 lines from scout: `path` - role. Existing tests worth reusing.>
 
 ## 3. Constraints and non-goals
 - Must: <...>
@@ -39,7 +39,7 @@ Feature: <name>
 ## 6. Tasks
 <!-- Parallel: yes only if the task's files overlap no other open task and it changes no interface another task uses -->
 
-### T1 — <title>
+### T1 - <title>
 - Files: `<path>`, `<test path>`
 - Depends on: none
 - Parallel: no
@@ -52,7 +52,7 @@ Feature: <name>
 - Escalate if: <task-specific risks beyond the builder's standard triggers>
 - [ ] T1 done
 
-### T2 — <title>
+### T2 - <title>
 - Files:
 - Depends on: T1
 - Parallel: no
@@ -64,10 +64,10 @@ Feature: <name>
 - [ ] T2 done
 
 ## 7. Escalations
-<!-- Orchestrated mode: the architect copies packets here. Manual relay: the builder appends them. ### E<n> — T<k> — <title> -->
+<!-- Orchestrated mode: the architect copies packets here. Manual relay: the builder appends them. ### E<n> - T<k> - <title> -->
 
 ## 8. Decision log
-<!-- Architect appends: D<n> (resolves E<n>): decision — why — tasks changed -->
+<!-- Architect appends: D<n> (resolves E<n>): decision - why - tasks changed -->
 
 ## 9. Progress log
 <!-- One line per finished task: written by the architect in orchestrated mode, by the builder in manual relay -->
