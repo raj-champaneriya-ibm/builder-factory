@@ -5,6 +5,12 @@
         "command": "node \"${PLUGIN_ROOT}/scripts/guard-scope.mjs\"",
         "timeout": 10
       }
+    ],
+    "postToolUse": [
+      {
+        "command": "node \"${PLUGIN_ROOT}/scripts/record-trace.mjs\"",
+        "timeout": 5
+      }
     ]
   }
 }

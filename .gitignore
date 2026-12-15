@@ -1,2 +1,8 @@
 .DS_Store
 design/
+evals/.venv/
+evals/.deepeval/
+evals/.pytest_cache/
+evals/*.egg-info/
+__pycache__/
+.copilot-tracking/evals/

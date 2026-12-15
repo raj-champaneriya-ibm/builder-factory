@@ -76,6 +76,10 @@ Dispatch builders serially unless each has an isolated worktree or the host enfo
 
 The pre-edit guard denies recognized out-of-scope writes and rejects unknown tools for an identified architect, reviewer, gate, or parallel builder. Direct writes to workflow controls require `BUILDER_FACTORY_MAINTAINER=1` in the host environment; this does not remove role limits. The guard depends on host-provided role and tool data. It is not a sandbox and does not inspect shell command effects; keep host approvals enabled.
 
+## Evaluate the agents
+
+`evals/` scores each role on Task Completion, Step Efficiency, Argument Correctness, Tool Correctness, Plan Adherence, and Plan Quality with [DeepEval](https://deepeval.com). Deterministic metrics run offline and gate regressions against a baseline recorded from a real orchestrated run; DeepEval's LLM-judged metrics run beside them only when you configure a judge. The baseline shows builders wrote every file through the shell, which the pre-edit guard never sees. Set `BUILDER_FACTORY_TRACE_DIR` to record tool calls through the optional `postToolUse` hook. See [evals/README.md](evals/README.md).
+
 ## Editorial validation case
 
 `examples/rajc-article-factory/` proves the four extension points without changing any file in `com.github.copilot/` or `skills/`. It adds the `editorial-gate` agent, the `unslop-voice` skill, repository writing instructions, and `.github/factory/hooks/check-article.mjs` to turn a brief into the finished Hugo post for `rajc.work`.
